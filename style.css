@@ -39,6 +39,14 @@ header{
 #nadpis{
     margin-right: 100px;
     padding-bottom: 60px;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    padding-left: 100px;
+    background-image: linear-gradient(to bottom, gray 0%, white 10%, white 90%, gray 100%);
 }
 
 #cerneLogo{
@@ -83,7 +91,7 @@ body main{
     background-color: #d6d4d4;
 }
 
-#uvod, #procMy, #nadpis, #oNas, #oteviraciDoby{
+#uvod, #procMy, #oNas, #oteviraciDoby{
     margin-left: 100px;
 }
 
@@ -207,8 +215,8 @@ a{
     box-sizing: border-box;
     padding-left: 100px;
     padding-right: 20px;
-    padding-top: 200px;
-    padding-bottom: 200px;
+    padding-top: 10px;
+    padding-bottom: 10px;
 
     background-image: 
         linear-gradient(to right, 
@@ -228,11 +236,9 @@ a{
 /*nastaveni sluzeb 1*/
 #sluzba1 p{
     font-size: 300%;
-    height: 50%;
-    width: 50%;
-    background-color: #212121;
+    height: 30%;
+    width: 30%;
     padding: 50px;
-    border: 1px #212121 solid;
     border-radius: 10px;
 }
 
@@ -241,15 +247,15 @@ a{
     box-sizing: border-box;
     padding-left: 100px;
     padding-right: 20px;
-    padding-top: 200px;
-    padding-bottom: 200px;
+    padding-top: 10px;
+    padding-bottom: 10px;
 
     background-image: 
         linear-gradient(to left, 
             rgba(0, 0, 0, 1) 0, 
             rgba(0, 0, 0, 1) 0px, 
             rgba(0, 0, 0, 0.9) 400px, 
-            rgba(0, 0, 0, 0.4) 600px,
+            rgba(0, 0, 0, 0.9) 600px,
             rgba(0, 0, 0, 0.2) 100%), 
         url('img/unfall.jpeg');
         
@@ -259,14 +265,21 @@ a{
     color: #ebebeb;
 }
 
+.spanik{
+    font-size: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: #c9c9c9 solid 2px;
+}
+
 /*nastaveni sluzeb 2*/
 #sluzba2 p{
     font-size: 300%;
-    height: 50%;
-    width: 50%;
-    background-color: #212121;
+    height: 30%;
+    width: 30%;
     padding: 50px;
-    border: 1px #212121 solid;
     border-radius: 10px;
 }
 
@@ -275,8 +288,8 @@ a{
     box-sizing: border-box;
     padding-left: 100px;
     padding-right: 20px;
-    padding-top: 200px;
-    padding-bottom: 200px;
+    padding-top: 10px;
+    padding-bottom: 10px;
 
     background-image: 
         linear-gradient(to right, 
@@ -296,11 +309,9 @@ a{
 /*nastaveni sluzeb 3*/
 #sluzba3 p{
     font-size: 300%;
-    height: 50%;
-    width: 50%;
-    background-color: #212121;
+    height: 30%;
+    width: 30%;
     padding: 50px;
-    border: 1px #212121 solid;
     border-radius: 10px;
 }
 
@@ -309,15 +320,15 @@ a{
     box-sizing: border-box;
     padding-left: 100px;
     padding-right: 20px;
-    padding-top: 200px;
-    padding-bottom: 200px;
+    padding-top: 10px;
+    padding-bottom: 10px;
 
     background-image: 
         linear-gradient(to left, 
             rgba(0, 0, 0, 1) 0, 
             rgba(0, 0, 0, 1) 0px, 
             rgba(0, 0, 0, 0.9) 400px, 
-            rgba(0, 0, 0, 0.4) 600px,
+            rgba(0, 0, 0, 0.9) 600px,
             rgba(0, 0, 0, 0.2) 100%), 
         url('img/kundendienst.jpeg');
         
@@ -330,33 +341,12 @@ a{
 /*nastaveni sluzeb 4*/
 #sluzba4 p{
     font-size: 300%;
-    height: 50%;
-    width: 50%;
-    background-color: #212121;
+    height: 30%;
+    width: 30%;
     padding: 50px;
-    border: 1px #212121 solid;
     border-radius: 10px;
 }
 
-/*plynuly prechod mezi sluzbami*/
-#mrizka{
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    background-color: #000;
-}
-
-#sluzba1{
-    -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 calc(100% - 150px), transparent 100%);
-    mask-image: linear-gradient(to bottom, #000 0, #000 calc(100% - 150px), transparent 100%);
-}
-
-#sluzba2, #sluzba3{
-    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 150px, #000 calc(100% - 150px), transparent 100%);
-    mask-image: linear-gradient(to bottom, transparent 0, #000 150px, #000 calc(100% - 150px), transparent 100%);
-}
-
-#sluzba4{
-    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 150px, #000 100%);
-    mask-image: linear-gradient(to bottom, transparent 0, #000 150px, #000 100%);
+.paragrafSluzeb2{
+    margin-left: 50%;
 }
