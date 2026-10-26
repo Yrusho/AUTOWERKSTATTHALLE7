@@ -68,6 +68,7 @@ header{
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 1px;
+    color: white;
 }
 
 nav {
@@ -349,4 +350,76 @@ a{
 
 .paragrafSluzeb2{
     margin-left: 50%;
+}
+
+#procMy{
+    margin-right: 100px;
+    padding-bottom: 60px;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    padding-left: 100px;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-weight: 800; 
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: #111827;     
+    margin-bottom: 1rem;
+}
+
+#procMy h1{
+    font-size: 500%;
+}
+
+#procMy a{
+    margin-top: -50px;
+    font-size: 200%;
+}
+
+#duvody{
+    margin-top: -50px;
+}
+
+#procMy h2{
+    font-size: 300%;
+}
+/*test*/
+#procMy {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-left: 0;
+}
+
+#procMy h1 {
+    width: 100%;
+    text-align: center;
+}
+
+.center-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+#duvody {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* Zbytek textů pod tím (h2, odstavce, seznam) vrátíme zpět doleva s původním odsazením */
+#procMy h2, 
+#procMy > p:not(#duvody), 
+#procMy #vety, 
+#procMy #body {
+    align-self: flex-start;
+    text-align: left;
+    margin-left: 100px;
+    width: calc(100% - 100px);
 }
