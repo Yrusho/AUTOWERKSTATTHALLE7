@@ -1,0 +1,362 @@
+body{
+    background-color: black;
+}
+
+main{
+    background-color: #949494;
+}
+
+header{
+    background-color: black;
+    color: #F8FAFC;
+    padding-bottom: 20px;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+#zacatek img{
+    margin-bottom: -10px;
+}
+
+#zacatek{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+#zacatek::after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px;
+    height: 5px;
+    background-color: #212121;
+}
+
+#nadpis{
+    margin-right: 100px;
+    padding-bottom: 60px;
+}
+
+#cerneLogo{
+    height: 200px;
+    width: auto;
+    margin-bottom: 50px;
+}
+
+
+
+#navigace {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 20px;
+}
+
+#navigace a{
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+nav {
+    margin: 0 90px; 
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    color: #F8FAFC;
+    font-size: 130%;
+}
+
+a{
+    color: #F8FAFC;
+}
+
+main{
+    padding-top: 20px;
+}
+
+body main{
+    background-color: #d6d4d4;
+}
+
+#uvod, #procMy, #nadpis, #oNas, #oteviraciDoby{
+    margin-left: 100px;
+}
+
+#uvodNadpis{
+    font-family: 'Helvetica Neue', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #e6e6e8;
+    line-height: 1.2;
+    margin-bottom: -10px;
+    display: flex;
+    height: 300px;
+    width: 250px;
+}
+
+#uvod h2{
+    margin-top: -20px;
+    color: #c9c9c9;
+}
+
+#uvod button{
+    color: #ebebeb;
+    margin-top: -10px;
+    font-size: 120%;
+    background-color: #db3e00 ;
+    width: 300px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    display: flex;
+    justify-content: center;
+    border: black solid 1px;
+    border-radius: 5px;
+}
+
+#uvod {
+    margin-left: calc(-50vw + 50%);
+    margin-right: calc(-50vw + 50%);
+    padding-left: calc(50vw - 50% + 100px);
+    padding-right: calc(50vw - 50%);
+    
+    padding-top: 60px;
+    padding-bottom: 60px;
+
+    background-image: 
+        linear-gradient(to right, 
+            rgba(0, 0, 0, 0.85) 0%, 
+            rgba(0, 0, 0, 0.6) 100%, 
+            rgba(0, 0, 0, 0.4) 100%), 
+        url('img/banner.jpeg');
+        
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+h2{ 
+    color: #2d3748;
+}
+
+
+#sluzby h1{
+    color: #1E293B;
+    font-size: 400%;
+}
+
+#nabitky{
+    font-size: 150%;
+    margin-top: -20px;
+    color: #334155;
+}
+
+footer{
+    color: white;
+    text-align: center;
+}
+
+a{
+    text-decoration: none;
+}
+
+main {
+    padding-top: 0;
+}
+
+#uvodNadpis {
+    margin-top: 0;
+    font-family: 'Helvetica Neue', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #e6e6e8;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    display: flex;
+    height: 300px;
+    width: 250px;
+}
+
+#nabitky{
+    color: #db3e00;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 800;
+    font-size: 150%;
+    line-height: 1.1;
+    margin-top: -50px;
+    margin-left: 10px;
+    margin-bottom: 1.5rem;
+}
+
+#sluzby h2{
+    margin-left: 10px;
+}
+
+a{
+    color: black;
+}
+
+/*sluzby#######################################################################*/
+#sluzba1{
+    width: 100%;
+    box-sizing: border-box;
+    padding-left: 100px;
+    padding-right: 20px;
+    padding-top: 200px;
+    padding-bottom: 200px;
+
+    background-image: 
+        linear-gradient(to right, 
+            rgba(0, 0, 0, 1) 0, 
+            rgba(0, 0, 0, 1) 0px, 
+            rgba(0, 0, 0, 0.9) 400px, 
+            rgba(0, 0, 0, 0.4) 600px,
+            rgba(0, 0, 0, 0.2) 100%), 
+        url('img/kundendienst.jpeg');
+        
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #ebebeb;
+}
+
+/*nastaveni sluzeb 1*/
+#sluzba1 p{
+    font-size: 300%;
+    height: 50%;
+    width: 50%;
+    background-color: #212121;
+    padding: 50px;
+    border: 1px #212121 solid;
+    border-radius: 10px;
+}
+
+#sluzba2{
+    width: 100%;
+    box-sizing: border-box;
+    padding-left: 100px;
+    padding-right: 20px;
+    padding-top: 200px;
+    padding-bottom: 200px;
+
+    background-image: 
+        linear-gradient(to left, 
+            rgba(0, 0, 0, 1) 0, 
+            rgba(0, 0, 0, 1) 0px, 
+            rgba(0, 0, 0, 0.9) 400px, 
+            rgba(0, 0, 0, 0.4) 600px,
+            rgba(0, 0, 0, 0.2) 100%), 
+        url('img/unfall.jpeg');
+        
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #ebebeb;
+}
+
+/*nastaveni sluzeb 2*/
+#sluzba2 p{
+    font-size: 300%;
+    height: 50%;
+    width: 50%;
+    background-color: #212121;
+    padding: 50px;
+    border: 1px #212121 solid;
+    border-radius: 10px;
+}
+
+#sluzba3{
+    width: 100%;
+    box-sizing: border-box;
+    padding-left: 100px;
+    padding-right: 20px;
+    padding-top: 200px;
+    padding-bottom: 200px;
+
+    background-image: 
+        linear-gradient(to right, 
+            rgba(0, 0, 0, 1) 0, 
+            rgba(0, 0, 0, 1) 0px, 
+            rgba(0, 0, 0, 0.9) 400px, 
+            rgba(0, 0, 0, 0.4) 600px,
+            rgba(0, 0, 0, 0.2) 100%), 
+        url('img/reifen.jpeg');
+        
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #ebebeb;
+}
+
+/*nastaveni sluzeb 3*/
+#sluzba3 p{
+    font-size: 300%;
+    height: 50%;
+    width: 50%;
+    background-color: #212121;
+    padding: 50px;
+    border: 1px #212121 solid;
+    border-radius: 10px;
+}
+
+#sluzba4{
+    width: 100%;
+    box-sizing: border-box;
+    padding-left: 100px;
+    padding-right: 20px;
+    padding-top: 200px;
+    padding-bottom: 200px;
+
+    background-image: 
+        linear-gradient(to left, 
+            rgba(0, 0, 0, 1) 0, 
+            rgba(0, 0, 0, 1) 0px, 
+            rgba(0, 0, 0, 0.9) 400px, 
+            rgba(0, 0, 0, 0.4) 600px,
+            rgba(0, 0, 0, 0.2) 100%), 
+        url('img/kundendienst.jpeg');
+        
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #ebebeb;
+}
+
+/*nastaveni sluzeb 4*/
+#sluzba4 p{
+    font-size: 300%;
+    height: 50%;
+    width: 50%;
+    background-color: #212121;
+    padding: 50px;
+    border: 1px #212121 solid;
+    border-radius: 10px;
+}
+
+/*plynuly prechod mezi sluzbami*/
+#mrizka{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #000;
+}
+
+#sluzba1{
+    -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 calc(100% - 150px), transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 0, #000 calc(100% - 150px), transparent 100%);
+}
+
+#sluzba2, #sluzba3{
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 150px, #000 calc(100% - 150px), transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0, #000 150px, #000 calc(100% - 150px), transparent 100%);
+}
+
+#sluzba4{
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 150px, #000 100%);
+    mask-image: linear-gradient(to bottom, transparent 0, #000 150px, #000 100%);
+}

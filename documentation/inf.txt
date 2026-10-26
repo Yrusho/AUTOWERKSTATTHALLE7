@@ -1,0 +1,214 @@
+AUTOWERKSTATT HALLE 7 MECHANICS-SUPERIOR-TECHNOLOGY
+AUTOWERKSTATT HALLE 7
+BERND WILHELM
+Staatlich geprüfter Techniker u.
+Bachelor Professional
+Am Michlbach7 in 92648 Vohenstrauß
+E-Mail: autowerkstatt.halle7@gmx.de
+Mobil: 0174 3183987
+
+=====================================================================
+WEB - NAVRH STRUKTURY A OBSAHU (AUTOWERKSTATT HALLE 7)
+=====================================================================
+
+1) DOPORUCENA STRUKTURA (jednostrankovy web s kotvami)
+- Header / navigace: Start | Leistungen | Ueber uns | Galerie | Kontakt
+  + CTA tlacitko "Termin vereinbaren" (odkaz na tel: 0174 3183987)
+- Hero (uvodni sekce): logo ve white variante + slogan
+  "MECHANICS-SUPERIOR-TECHNOLOGY", kratky podnadpis, 2 CTA
+  (Termin vereinbaren / Jetzt anrufen)
+- Leistungen (sluzby): karty s ikonami a kratkym popisem
+- Ueber uns: Bernd Wilhelm, kvalifikace (Staatlich gepruefter Techniker,
+  Bachelor Professional), zkusenosti, filozofie dilny
+- Warum wir / vyhody: 4-6 bodu (kvalita, zkusenosti, ferove ceny,
+  rychlost, osobni pristup, moderni technika)
+- Galerie / Werkstatt: fotky dilny, tymu, prace
+- Kundenstimmen (recenze) - volitelne
+- FAQ - volitelne (HU/AU, ceny, objednani, nahradni dil)
+- Kontakt: adresa, telefon, e-mail, oteviraci doba, mapa (Google Maps),
+  kontaktni formular / objednavka terminu
+- Footer: kontakt, Impressum, Datenschutz, copyright
+
+2) SLUZBY - TIPY NA POLOZKY (nemecky)
+- Inspektion & Wartung
+- HU/AU (TUEV / DEKRA)
+- Bremsenservice
+- Reifenwechsel & Reifeneinlagerung
+- Klimaservice
+- Oelwechsel
+- Fehlerdiagnose / Fahrzeugelektronik
+- Unfallreparatur & Karosserie
+- Fahrzeugaufbereitung / Reinigung
+- Hol- & Bringservice (vyzvednuti a vraceni vozu)
+- Dotaz: presny seznam sluzeb potvrdit s klientem
+
+3) NAVRHY TEXTU (DE)
+- Hero nadpis: "Ihre Kfz-Werkstatt in Vohenstrauss"
+- Hero podnadpis: "Kompetente Reparatur, Wartung und Service -
+  schnell, zuverlaessig und zu fairen Preisen."
+- CTA: "Termin vereinbaren" / "Jetzt anrufen"
+- Ueber uns: "Als staatlich gepruefter Techniker und Bachelor
+  Professional stehe ich fuer fundiertes Fachwissen und ehrliche Arbeit."
+- Vyhody: "Persoenlich. Kompetent. Zuverlaessig."
+
+4) CO JE POTREBA ZISKAT OD KLIENTA
+- oteviraci doba (vcetne soboty / svatku)
+- presny seznam sluzeb + orientacni ceny nebo "auf Anfrage"
+- certifikace a partnerstvi (TUEV, DEKRA, znacky dilu)
+- fotky: dilna, tym, interier, exterier, pracovni postupy
+- logo v SVG nebo kvalitnim PNG (uz mame black + white variantu)
+- reference / recenze (Google, Facebook)
+- socialni site + Google Business profil (odkaz na recenze)
+- udaje pro Impressum: cele jmeno, adresa, telefon, e-mail,
+  USt-IdNr., odpovedna osoba
+- text Datenschutz (GDPR)
+- jazyky webu: DE (pripadne CZ/EN)
+
+5) TECHNICKE POZNAMKY
+- logo: img/black/ (svetle pozadi), img/white/ (tmave pozadi),
+  logoBlack0Banner.png pro siroky hero
+- barvy webu odvodit z loga (tmava + akcentni)
+- responzivita, lazy-load fotek, alt texty
+- SEO: title + meta description, klíčová slova:
+  Autowerkstatt Vohenstrauss, Kfz-Werkstatt, Inspektion, HU/AU,
+  Reifenwechsel, Reparatur
+- LocalBusiness schema.org + Google Maps embed
+- formular: napojit na e-mail (Formspree / PHP / mailto)
+- cookie lista, pokud bude analytika
+- pristupnost: kontrast, dostatecna velikost pisma
+- obrazky optimalizovat (WebP)
+- v Nemecku povinne stranky Impressum a Datenschutz
+
+=====================================================================
+BETRIEBSDATEN - AUTOWERKSTATT HALLE 7
+=====================================================================
+
+INHABER
+- Name: Bernd Wilhelm
+- Geboren: 03.01.1970
+- Qualifikation: Kfz- und Karosserie-Meister, Staatlich geprüfter Techniker
+- Zusatzqualifikationen: Klimaschein, Airbagschein
+- Betriebsform: Einmann-Betrieb
+
+ANSCHRIFTEN
+- Postanschrift: Bernd Wilhelm, Sternstraße 4, 92648 Vohenstrauß
+- Betriebsadresse: Am Michlbach 7, 92648 Vohenstrauß
+- Mobil: 0174 3183987
+- E-Mail: autowerkstatt.halle7@gmx.de
+
+BETRIEBSSTÄTTE
+- Halle mit Showroom und Dialogannahme: 30 m x 12 m
+- Zusätzliche Lackierhalle: 5,30 m x 3,70 m
+- Grundstück: 2000 m²
+- Firmenname: Autowerkstatt Halle 7
+- Fabrikat: Servicestation für Lamborghini OST
+
+LEISTUNGEN (GEWÜNSCHT)
+- Kundendienst für alle Fahrzeuge
+- Servicearbeiten für alle Fahrzeuge
+- Reifendienst
+- Technische Reparaturen an Windschutzscheiben
+- Klimaservice
+- Kleine Lackierarbeiten
+- Unfallinstandsetzung
+- Richtbankarbeiten
+- Restaurationsarbeiten an der Karosserie
+- Youngtimer-Instandsetzung
+- Diagnose an Fahrzeugen
+- Vorbereitung für HU/AU
+- Zahnriemenwechsel (nicht bei allen Modellen)
+
+NICHT GEWÜNSCHT
+- HU im Haus
+- AU im Haus
+- Bremsenprüfstand im Haus (nur bei einem guten Angebot)
+- Größere Reparaturen am Motor
+  (Motorständer, Kran und Getriebeheber werden trotzdem benötigt)
+- Achsvermessung
+
+=====================================================================
+PROVOZNÍ ÚDAJE - AUTOWERKSTATT HALLE 7 (český překlad)
+=====================================================================
+
+MAJITEL
+- Jméno: Bernd Wilhelm
+- Narozen: 03.01.1970
+- Kvalifikace: mistr v oboru automobily a karoserie, státem zkoušený technik
+- Doplňkové kvalifikace: osvědčení na klimatizace, osvědčení na airbagy
+- Forma podnikání: podnik jednoho člověka (Einmann-Betrieb)
+
+ADRESY
+- Poštovní adresa: Bernd Wilhelm, Sternstraße 4, 92648 Vohenstrauß
+- Adresa provozovny: Am Michlbach 7, 92648 Vohenstrauß
+- Mobil: 0174 3183987
+- E-mail: autowerkstatt.halle7@gmx.de
+
+PROVOZOVNA
+- Hala se showroomem a dialogovým příjmem vozidel: 30 m x 12 m
+- Samostatná lakýrnická hala: 5,30 m x 3,70 m
+- Pozemek: 2000 m²
+- Název firmy: Autowerkstatt Halle 7
+- Značka: servisní stanice pro Lamborghini OST
+
+SLUŽBY (POŽADOVANÉ)
+- Servis a údržba pro všechny vozy
+- Servisní práce na všech vozidlech
+- Pneuservis
+- Technické opravy čelních skel
+- Klimaservis
+- Drobné lakýrnické práce
+- Opravy po nehodě
+- Práce na rovnací stolici (Richtbank)
+- Renovační práce na karoserii
+- Uvedení youngtimerů do provozuschopného stavu
+- Diagnostika vozidel
+- Příprava na HU/AU (technická a emisní prohlídka)
+- Výměna rozvodového řemene (ne u všech modelů)
+
+NEPOŽADOVANÉ
+- HU (technická prohlídka) přímo v provozovně
+- AU (emisní prohlídka) přímo v provozovně
+- Brzdová zkušebna v provozovně (pouze při dobré nabídce)
+- Větší opravy motoru
+  (stojan na motor, jeřáb a zvedák převodovky jsou přesto potřeba)
+- Geometrie náprav (seřízení)
+
+=====================================================================
+DOKUMENTACE PDF - CAR-O-LINER (shrnutí)
+=====================================================================
+
+1) 33248W_Mark6_2019-07_BrochureWEB_DE.pdf (13 stran)
+Překlad: "Mark6 - CZ preklad.docx"
+- Produkt: Car-O-Liner MARK6 - flexibilní rovnací stolice / rovnací
+  systém pro kvalitní opravy havarovaných vozidel, vhodný pro většinu
+  osobních a lehkých užitkových vozidel (vany, SUV, LLkw).
+- Montáž: pevná, mobilní nebo podlahová (Unterflur).
+- 10t rovnací zařízení, tažná síla 2800 kg, tažný rozsah 360°;
+  volitelně nůžkový zvedák (stolici i vůz zvedá společně).
+- Kompatibilní se systémy ukotvení EVO 1, 2, 3 a s měřicím systémem
+  Car-O-Tronic; možnost kombinace s BenchRack.
+- Technická data: délka 4060 mm, šířka 900 mm, hmotnost se zvedací
+  plošinou 680 kg, nosnost 10 t, max. délka s rovnacím zařízením
+  5180 mm, prostor pro zařízení oboustranně 3140 mm.
+- Obsahuje tabulky standardních komponent a objednacích čísel
+  (MARK6 Classic/Standard, rampy, sady kol, EVO, příslušenství).
+
+2) 33536W_Car-O-Tronic_2019-07_BrochureWEB_DE.pdf (12 stran)
+Překlad: "Car-O-Tronic - CZ preklad.docx"
+- Produkt: Car-O-Liner CAR-O-TRONIC - 3D měřicí systém pro karoserie,
+  nejrychlejší a nejpřesnější na trhu, ve verzích X1, X2 a X3.
+- Bezdrátový přenos dat 3x za sekundu (Bluetooth, třída 1),
+  bez terčů a laseru; integrované dálkové ovládání, Smart LED,
+  měření horní i spodní části karoserie.
+- Software Vision2 (X1 = spodní část, X2 = spodní + horní část,
+  X3 = bodové měření, diagnostika podvozku, VIN, EVO).
+- Databáze Car-O-Data: 16 500+ naměřených vozidel, roční licence,
+  online aktualizace přes VisionWeb.
+- Technická data: rozlišení ±0,5 mm, výdrž aku 6-8 h, nabíjení
+  2-3 h (80 %), hmotnost saní 18 kg, prostor 5,72 x 1,84 x 0,9 m
+  (X1) až 6,72 x 2,12 x 1,99 m (X2/X3).
+
+Souvislost s klientem: jde o vybavení pro Richtbankarbeiten,
+Unfallinstandsetzung a Diagnose - vhodné jako podklad pro sekce
+Leistungen / Galerie na webu (foto: img/rovenaciRam.jpg).
+
