@@ -1,9 +1,23 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    overflow-x: hidden;
+}
+
 body{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
     background-color: black;
 }
 
 main{
     background-color: #949494;
+    padding-top: 20px;
 }
 
 header{
@@ -37,16 +51,16 @@ header{
 }
 
 #nadpis{
-    margin-right: 100px;
+    margin: 0;
     padding-bottom: 60px;
-    top: 0;
-    left: 0;
+    padding-left: 100px;
+    padding-right: 100px;
     width: 100%;
     display: flex;
     flex-direction: column;
     gap: 0;
-    padding-left: 100px;
     background-image: linear-gradient(to bottom, gray 0%, white 10%, white 90%, gray 100%);
+    box-sizing: border-box;
 }
 
 #cerneLogo{
@@ -84,12 +98,8 @@ a{
     color: #F8FAFC;
 }
 
-main{
-    padding-top: 20px;
-}
-
 body main{
-    background-color: #d6d4d4;
+    background-color: white;
 }
 
 #uvod, #procMy, #oNas, #oteviraciDoby{
@@ -352,74 +362,68 @@ a{
     margin-left: 50%;
 }
 
-#procMy{
-    margin-right: 100px;
+/*
+#procMy :not(.center-box) {
+    margin: 0;
     padding-bottom: 60px;
-    top: 0;
-    left: 0;
+    padding-left: 100px;
+    padding-right: 100px;
     width: 100%;
     display: flex;
     flex-direction: column;
     gap: 0;
-    padding-left: 100px;
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     font-weight: 800; 
     line-height: 1.2;
     letter-spacing: -0.02em;
     color: #111827;     
-    margin-bottom: 1rem;
+    box-sizing: border-box;
 }
-
-#procMy h1{
-    font-size: 500%;
-}
-
-#procMy a{
-    margin-top: -50px;
-    font-size: 200%;
-}
+*/
 
 #duvody{
     margin-top: -50px;
 }
 
-#procMy h2{
+.center-box{
+    text-align: center;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-weight: 800;
+}
+
+.center-box h1{
+    font-size: 500%;
+}
+
+
+.center-box p{
+    font-size: 150%;
+}
+
+#vice{
+    border-top: 3px solid black;
+    margin-top: -5px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 300px;
+    border-bottom: 3px solid black;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+#nadpisProcMy{
+    text-align: center;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-weight: 800;
+    margin: 100px auto 0;
     font-size: 300%;
-}
-/*test*/
-#procMy {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    padding-left: 0;
+    border-bottom: solid #1E293B 3px;
+    padding-bottom: 50px;
+    max-width: 800px;
 }
 
-#procMy h1 {
-    width: 100%;
-    text-align: center;
-}
+/*AI*/
 
-.center-box {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-}
-
-#duvody {
-    margin-top: 0;
-    margin-bottom: 10px;
-}
-
-/* Zbytek textů pod tím (h2, odstavce, seznam) vrátíme zpět doleva s původním odsazením */
-#procMy h2, 
-#procMy > p:not(#duvody), 
-#procMy #vety, 
-#procMy #body {
-    align-self: flex-start;
+.veticky{
     text-align: left;
-    margin-left: 100px;
-    width: calc(100% - 100px);
 }
