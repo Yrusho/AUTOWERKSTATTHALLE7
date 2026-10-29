@@ -1,0 +1,759 @@
+/* VAR 2 - PREMIUM EDITORIAL
+   Warm ivory, deep graphite and bronze. Serif headlines, quiet luxury. */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+    --paper: #f7f5f0;
+    --paper-2: #efece4;
+    --ink: #171a1c;
+    --muted: #6b6f70;
+    --line: #d8d4ca;
+    --bronze: #9a7b4f;
+    --serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+::selection {
+    background: var(--bronze);
+    color: #ffffff;
+}
+
+/* ---------------- Header ---------------- */
+
+header#banner {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    padding: 22px clamp(18px, 5vw, 60px) 0;
+    background: rgba(247, 245, 240, 0.94);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+}
+
+#zacatek {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+}
+
+#cerneLogo {
+    height: 68px;
+    width: auto;
+    margin: 0;
+}
+
+#navigace {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6px 34px;
+    padding: 0 0 18px;
+}
+
+#navigace nav {
+    margin: 0;
+    display: block;
+    font-size: 1rem;
+}
+
+#navigace a {
+    position: relative;
+    display: inline-block;
+    padding: 4px 0;
+    color: #4c5153;
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    transition: color 0.25s ease;
+}
+
+#navigace a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 1px;
+    background: var(--bronze);
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.3s ease;
+}
+
+#navigace a:hover {
+    color: var(--ink);
+}
+
+#navigace a:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+/* ---------------- Hero ---------------- */
+
+main {
+    background: var(--paper);
+}
+
+#uvod {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 74vh;
+    padding: clamp(64px, 9vw, 120px) clamp(22px, 6vw, 90px);
+    background:
+        linear-gradient(90deg,
+            var(--paper) 0%,
+            var(--paper) 40%,
+            rgba(247, 245, 240, 0.72) 56%,
+            rgba(247, 245, 240, 0.08) 100%),
+        url('img/banner.jpeg') right center / cover no-repeat;
+    border-bottom: 1px solid var(--line);
+}
+
+#uvodNadpis {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 16ch;
+    margin: 0;
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: clamp(2.6rem, 5.6vw, 5.2rem);
+    font-weight: 500;
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+}
+
+#uvod h2 {
+    max-width: 50ch;
+    margin: 24px 0 34px;
+    color: #4c5153;
+    font-family: var(--sans);
+    font-size: clamp(1.02rem, 1.4vw, 1.22rem);
+    font-weight: 300;
+    line-height: 1.75;
+}
+
+#uvod button {
+    align-self: flex-start;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    font: inherit;
+}
+
+#uvod button a {
+    display: inline-flex;
+    align-items: center;
+    padding: 17px 34px;
+    background: var(--ink);
+    color: var(--paper);
+    border-radius: 2px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    transition: background 0.25s ease, color 0.25s ease;
+}
+
+#uvod button a:hover {
+    background: var(--bronze);
+    color: #ffffff;
+}
+
+/* ---------------- Services header ---------------- */
+
+#sluzby {
+    padding: clamp(72px, 9vw, 120px) clamp(22px, 6vw, 90px);
+    background: var(--paper);
+    border-top: 1px solid var(--line);
+}
+
+#nadpis {
+    width: auto;
+    max-width: 1200px;
+    margin: 0 auto clamp(38px, 5vw, 64px);
+    padding: 0;
+    background: none;
+    display: block;
+}
+
+#sluzby h1 {
+    margin: 0 0 10px;
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: clamp(2.2rem, 4.5vw, 4rem);
+    font-weight: 500;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+}
+
+#nadpis > a {
+    display: inline-block;
+    margin-bottom: 26px;
+}
+
+#nabitky {
+    display: inline-block;
+    margin: 0;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--bronze);
+    color: var(--bronze);
+    font-family: var(--sans);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    line-height: 1.2;
+    text-transform: uppercase;
+    transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+#nadpis > a:hover #nabitky {
+    color: var(--ink);
+    border-color: var(--ink);
+}
+
+#sluzby h2 {
+    max-width: 62ch;
+    margin: 0;
+    color: var(--muted);
+    font-family: var(--sans);
+    font-size: clamp(1rem, 1.35vw, 1.14rem);
+    font-weight: 300;
+    line-height: 1.75;
+}
+
+/* ---------------- Service cards ---------------- */
+
+#mrizka {
+    counter-reset: svc;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(18px, 2.4vw, 30px);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#sluzba1,
+#sluzba2,
+#sluzba3,
+#sluzba4 {
+    position: relative;
+    isolation: isolate;
+    counter-increment: svc;
+    display: flex;
+    align-items: flex-end;
+    min-height: clamp(350px, 40vw, 470px);
+    padding: clamp(24px, 3vw, 40px);
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 3px;
+}
+
+#sluzba1::before,
+#sluzba2::before,
+#sluzba3::before,
+#sluzba4::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: transform 1.1s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+#sluzba1::before { background-image: url('img/kundendienst.jpeg'); }
+#sluzba2::before { background-image: url('img/unfall.jpeg'); }
+#sluzba3::before { background-image: url('img/reifen.jpeg'); }
+#sluzba4::before { background-image: url('img/klima.jpeg'); }
+
+#sluzba1::after,
+#sluzba2::after,
+#sluzba3::after,
+#sluzba4::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(to top,
+        rgba(14, 16, 17, 0.9) 0%,
+        rgba(14, 16, 17, 0.45) 52%,
+        rgba(14, 16, 17, 0.04) 100%);
+    transition: background 0.45s ease;
+}
+
+#sluzba1:hover::before,
+#sluzba2:hover::before,
+#sluzba3:hover::before,
+#sluzba4:hover::before {
+    transform: scale(1.06);
+}
+
+#mrizka p {
+    width: auto;
+    height: auto;
+    max-width: 30ch;
+    margin: 0;
+    padding: 0;
+    border-radius: 0;
+    color: #ffffff;
+    font-family: var(--serif);
+    font-size: clamp(1.55rem, 2.5vw, 2.3rem);
+    font-weight: 500;
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+}
+
+#mrizka p::before {
+    content: "0" counter(svc) " \2014";
+    display: block;
+    margin-bottom: 12px;
+    color: #e6d7bd;
+    font-family: var(--sans);
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+}
+
+#sluzba2 p,
+#sluzba4 p {
+    margin-left: 0;
+    text-align: left;
+}
+
+.spanik {
+    display: block;
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.32);
+    color: rgba(255, 255, 255, 0.8);
+    font-family: var(--sans);
+    font-size: 0.92rem;
+    font-weight: 300;
+    line-height: 1.65;
+}
+
+.paragrafSluzeb1,
+.paragrafSluzeb2 {
+    margin-left: 0;
+}
+
+/* ---------------- "Warum wir" ---------------- */
+
+.center-box {
+    position: relative;
+    max-width: 860px;
+    margin: clamp(80px, 10vw, 140px) auto;
+    padding: 0 clamp(22px, 6vw, 40px);
+    color: var(--ink);
+    font-family: var(--serif);
+    text-align: center;
+}
+
+.center-box::before,
+.center-box::after {
+    content: "";
+    display: block;
+    width: 64px;
+    height: 1px;
+    margin: 0 auto;
+    background: var(--line);
+}
+
+.center-box::before {
+    margin-bottom: 30px;
+}
+
+.center-box::after {
+    margin-top: 30px;
+}
+
+.center-box h1 {
+    margin: 0 0 14px;
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+    font-style: italic;
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+}
+
+#duvody {
+    margin: 0;
+    color: var(--muted);
+    font-family: var(--sans);
+    font-size: clamp(1.05rem, 1.7vw, 1.35rem);
+    font-weight: 300;
+    letter-spacing: 0.03em;
+}
+
+#vice {
+    display: inline-block;
+    margin: 28px 0 0;
+    padding: 0 0 6px;
+    border: 0;
+    border-bottom: 1px solid var(--ink);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+#vice:hover {
+    color: var(--bronze);
+    border-color: var(--bronze);
+}
+
+/* ---------------- Why us ---------------- */
+
+#nadpisProcMy {
+    max-width: 1200px;
+    height: auto;
+    margin: 0 auto;
+    padding: 0 clamp(22px, 6vw, 90px) clamp(30px, 4vw, 50px);
+    border: 0;
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: clamp(2rem, 4vw, 3.4rem);
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+}
+
+#procMy {
+    padding: 0 clamp(22px, 6vw, 90px) clamp(80px, 10vw, 140px);
+    background: var(--paper);
+}
+
+#odpovedi {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: clamp(30px, 5vw, 70px);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#vety {
+    display: grid;
+    gap: 0;
+}
+
+.veticky {
+    margin: 0;
+    padding: 26px 0;
+    border-top: 1px solid var(--line);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: clamp(1.12rem, 1.65vw, 1.42rem);
+    font-weight: 500;
+    line-height: 1.5;
+    text-align: left;
+}
+
+.veticky:last-child {
+    border-bottom: 1px solid var(--line);
+}
+
+.spanik1 {
+    display: block;
+    margin-top: 10px;
+    padding-top: 0;
+    border: 0;
+    color: var(--muted);
+    font-family: var(--sans);
+    font-size: 0.9rem;
+    font-weight: 300;
+    line-height: 1.7;
+}
+
+#body {
+    padding: clamp(26px, 3vw, 42px);
+    background: var(--paper-2);
+    border: 1px solid var(--line);
+    border-radius: 3px;
+}
+
+#body ul {
+    display: grid;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#body li {
+    position: relative;
+    padding: 15px 0 15px 30px;
+    border-bottom: 1px solid var(--line);
+    color: #3c4143;
+    font-size: 0.94rem;
+    line-height: 1.65;
+}
+
+#body li:last-child {
+    border-bottom: 0;
+}
+
+#body li::before {
+    content: "\2014";
+    position: absolute;
+    top: 15px;
+    left: 0;
+    color: var(--bronze);
+    font-weight: 600;
+}
+
+/* ---------------- About / hours ---------------- */
+
+#oNas {
+    padding: clamp(72px, 9vw, 120px) clamp(22px, 6vw, 90px);
+    background: var(--ink);
+    color: var(--paper);
+}
+
+#oNas h1 {
+    margin: 0 0 20px;
+    color: var(--paper);
+    font-family: var(--serif);
+    font-size: clamp(2.2rem, 4.5vw, 3.8rem);
+    font-weight: 500;
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+}
+
+#oNas p {
+    max-width: 62ch;
+    margin: 0;
+    color: #c9c4b8;
+    font-size: clamp(1.02rem, 1.5vw, 1.25rem);
+    font-weight: 300;
+    line-height: 1.8;
+}
+
+#oteviraciDoby {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin: 0;
+    padding: clamp(46px, 7vw, 80px) clamp(22px, 6vw, 90px);
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+}
+
+#oteviraciDoby h3 {
+    margin: 0;
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: clamp(1.4rem, 2.6vw, 2.2rem);
+    font-weight: 500;
+    line-height: 1.1;
+}
+
+#oteviraciDoby p {
+    margin: 0;
+    color: var(--bronze);
+    font-family: var(--sans);
+    font-size: 1rem;
+    letter-spacing: 0.5em;
+}
+
+/* ---------------- Footer ---------------- */
+
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 24px;
+    padding: clamp(48px, 7vw, 80px) clamp(22px, 6vw, 90px);
+    background: var(--paper);
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.9rem;
+    text-align: left;
+}
+
+footer p {
+    width: 100%;
+    margin: 0;
+    line-height: 1.7;
+}
+
+footer p:first-of-type {
+    max-width: 30ch;
+    margin-bottom: 10px;
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: clamp(1.3rem, 2.2vw, 1.85rem);
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+footer p:last-of-type {
+    width: 100%;
+    margin-top: 26px;
+    padding-top: 22px;
+    border-top: 1px solid var(--line);
+    color: #8b8e8e;
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+}
+
+footer a {
+    display: inline-block;
+    color: var(--ink);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    border-bottom: 1px solid transparent;
+    transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+footer a:hover {
+    color: var(--bronze);
+    border-color: var(--bronze);
+}
+
+/* ---------------- Responsive ---------------- */
+
+@media (max-width: 980px) {
+    header#banner {
+        gap: 10px;
+        padding: 16px 20px 0;
+    }
+
+    #cerneLogo {
+        height: 52px;
+    }
+
+    #navigace {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        gap: 20px;
+        width: 100%;
+        padding-bottom: 14px;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    #navigace::-webkit-scrollbar {
+        display: none;
+    }
+
+    #navigace a {
+        white-space: nowrap;
+    }
+
+    #uvod {
+        min-height: 0;
+        padding: 64px 22px 60px;
+        background:
+            linear-gradient(90deg,
+                var(--paper) 0%,
+                var(--paper) 52%,
+                rgba(247, 245, 240, 0.55) 78%,
+                rgba(247, 245, 240, 0.12) 100%),
+            url('img/banner.jpeg') right center / cover no-repeat;
+    }
+
+    #uvodNadpis {
+        max-width: 100%;
+        font-size: clamp(2.3rem, 8.4vw, 4rem);
+    }
+
+    #mrizka {
+        grid-template-columns: 1fr;
+    }
+
+    #odpovedi {
+        grid-template-columns: 1fr;
+    }
+
+    #sluzba1,
+    #sluzba2,
+    #sluzba3,
+    #sluzba4 {
+        min-height: 330px;
+    }
+
+    #oteviraciDoby {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 540px) {
+    #cerneLogo {
+        height: 42px;
+    }
+
+    #uvod button a {
+        width: 100%;
+        justify-content: center;
+    }
+
+    #mrizka p {
+        font-size: 1.55rem;
+    }
+
+    .center-box h1 {
+        font-size: 2rem;
+    }
+
+    #nadpisProcMy {
+        font-size: 1.9rem;
+    }
+
+    #body {
+        padding: 22px;
+    }
+}
