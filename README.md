@@ -8,112 +8,112 @@
 
 > **Kompetente Reparatur, Wartung und Service – schnell, zuverlässig und zu fairen Preisen.**
 
-Oficiální webová prezentace pro **Autowerkstatt Halle 7** – Kfz- und Karosserie-Werkstatt ve Vohenstraußu. Projekt je postavený jako čistě statický web bez jakéhokoliv frameworku, build kroku nebo závislostí. Stačí otevřít `index.html` a web funguje.
+Offizielle Website für **Autowerkstatt Halle 7** – eine Kfz- und Karosserie-Werkstatt in Vohenstrauß. Das Projekt ist als rein statische Website ohne Framework, Build-Schritt oder Abhängigkeiten aufgebaut. Es genügt, `index.html` zu öffnen, und die Website funktioniert.
 
 ---
 
-## Obsah
+## Inhalt
 
-- [O projektu](#o-projektu)
-- [Co web obsahuje](#co-web-obsahuje)
-- [Struktura projektu](#struktura-projektu)
-- [Použité technologie](#použité-technologie)
-- [Design a vizuální styl](#design-a-vizuální-styl)
-- [Spuštění projektu](#spuštění-projektu)
-- [Stránky a navigace](#stránky-a-navigace)
-- [Kontaktní údaje](#kontaktní-údaje)
-- [Responzivita a dostupnost](#responzivita-a-dostupnost)
-- [SEO a výkon](#seo-a-výkon)
-- [Vývoj a konvence](#vývoj-a-konvence)
-- [Roadmapa](#roadmapa)
-- [Dokumentace](#dokumentace)
-- [Nasazení](#nasazení)
-- [Přispívání](#přispívání)
-- [Autor a licence](#autor-a-licence)
-
----
-
-## O projektu
-
-Autowerkstatt Halle 7 je malá rodinná autoservisní dílna zaměřená na osobní přístup, poctivou práci a férové ceny. Tento repozitář obsahuje webovou prezentaci, která má potenciálním zákazníkům rychle a srozumitelně představit nabízené služby, představit dílnu a jejího majitele a nabídnout snadný způsob, jak se spojit nebo si domluvit termín.
-
-Web je záměrně řešený jako **jednoduchá statická stránka**. Neobsahuje žádný CMS, databázi ani serverovou logiku. Díky tomu je možné ho hostovat prakticky kdekoliv – od klasického webhostingu přes GitHub Pages až po Netlify nebo Vercel – a to bez nutnosti instalovat cokoliv dalšího.
-
-Hlavní cíle projektu:
-
-- nabídnout jasný přehled služeb autoservisu,
-- vybudovat důvěru prostřednictvím sekce „Warum wir?“ a „Über uns“,
-- zpřístupnit telefonní číslo a e-mail na jednom viditelném místě,
-- působit moderně, tmavě a technicky, ale zároveň příjemně a důvěryhodně,
-- zajistit bezproblémové zobrazení na počítači, tabletu i telefonu.
-
-Celá komunikace na webu probíhá v **němčině**, protože cílovou skupinou jsou zákazníci v Německu, konkrétně v oblasti Vohenstraußu a okolí. Kód, komentáře a tento README jsou vedené v češtině.
+- [Über das Projekt](#über-das-projekt)
+- [Was die Website enthält](#was-die-website-enthält)
+- [Projektstruktur](#projektstruktur)
+- [Verwendete Technologien](#verwendete-technologien)
+- [Design und visueller Stil](#design-und-visueller-stil)
+- [Projekt starten](#projekt-starten)
+- [Seiten und Navigation](#seiten-und-navigation)
+- [Kontaktdaten](#kontaktdaten)
+- [Responsivität und Barrierefreiheit](#responsivität-und-barrierefreiheit)
+- [SEO und Performance](#seo-und-performance)
+- [Entwicklung und Konventionen](#entwicklung-und-konventionen)
+- [Roadmap](#roadmap)
+- [Dokumentation](#dokumentation)
+- [Deployment](#deployment)
+- [Mitwirken](#mitwirken)
+- [Autor und Lizenz](#autor-und-lizenz)
 
 ---
 
-## Co web obsahuje
+## Über das Projekt
 
-### Hlavní stránka
+Autowerkstatt Halle 7 ist eine kleine familiengeführte Autowerkstatt mit Fokus auf persönliche Betreuung, ehrliche Arbeit und faire Preise. Dieses Repository enthält die Website, die potenziellen Kunden die angebotenen Leistungen schnell und verständlich vorstellen, die Werkstatt und ihren Inhaber präsentieren und einen einfachen Weg bieten soll, Kontakt aufzunehmen oder einen Termin zu vereinbaren.
 
-Hlavní stránka (`index.html`) je koncipovaná jako jednostránková prezentace s postupně navazujícími sekcemi:
+Die Website ist bewusst als **einfache statische Seite** umgesetzt. Sie enthält kein CMS, keine Datenbank und keine Serverlogik. Dadurch lässt sie sich praktisch überall hosten – vom klassischen Webhosting über GitHub Pages bis hin zu Netlify oder Vercel – ohne dass etwas zusätzlich installiert werden muss.
 
-1. **Hlavička a navigace** – logo, odkazy na Start, Leistungen, Über uns, Galerie a Kontakte.
-2. **Hero sekce** – hlavní nadpis, podtitul a výrazné tlačítko pro domluvení termínu nebo zavolání.
-3. **Unsere Leistungen** – přehled hlavních služeb v přehledné mřížce:
-   - Kundendienst – pravidelný servis podle doporučení výrobce,
-   - Karosserie & Unfallinstandsetzung – opravy karoserie a po nehodě,
-   - Reifendienst – přezouvání a sezónní výměna pneumatik,
-   - Klimaservice – údržba a plnění klimatizace.
-4. **Warum wir?** – osobní, kompetentní a spolehlivý přístup, konzultace přímo u vozidla.
-5. **Warum Autowerkstatt Halle 7?** – podrobnější argumentace:
-   - osobní kontakt a přímá komunikace s mistrem,
-   - odborná kvalifikace (Kfz- und Karosserie-Meister, staatlich geprüfter Techniker),
-   - pečlivá práce a odborné opravy,
-   - férové ceny a transparentní dohody,
-   - široká nabídka služeb od diagnostiky po opravy po nehodě,
-   - individuální řešení podle konkrétního vozidla.
-6. **Über uns** – krátké představení dílny a jejího vedení.
-7. **Otevírací doba / termíny** – termíny po domluvě.
-8. **Patička** – telefon, e-mail, copyright a odkazy na Impressum, Datenschutz a Kontakt.
+Hauptziele des Projekts:
 
-### Samostatné podstránky
+- einen klaren Überblick über die Leistungen der Autowerkstatt bieten,
+- Vertrauen durch die Bereiche „Warum wir?“ und „Über uns“ aufbauen,
+- Telefonnummer und E-Mail an einer sichtbaren Stelle zugänglich machen,
+- modern, dunkel und technisch wirken, gleichzeitig aber angenehm und vertrauenswürdig,
+- eine problemlose Darstellung auf Computer, Tablet und Smartphone gewährleisten.
 
-Projekt nově obsahuje i připravené složky pro jednotlivé podstránky. Každá z nich má vlastní `index.html`, vlastní `style.css` a složku `img` pro obrázky:
+Die gesamte Kommunikation auf der Website erfolgt auf **Deutsch**, da die Zielgruppe Kunden in Deutschland ist, konkret im Raum Vohenstrauß und Umgebung. Code, Kommentare und dieses README sind auf Tschechisch verfasst.
+
+---
+
+## Was die Website enthält
+
+### Hauptseite
+
+Die Hauptseite (`index.html`) ist als einseitige Präsentation mit aufeinander aufbauenden Abschnitten konzipiert:
+
+1. **Header und Navigation** – Logo, Links zu Start, Leistungen, Über uns, Galerie und Kontakte.
+2. **Hero-Bereich** – Hauptüberschrift, Untertitel und auffälliger Button zur Terminvereinbarung oder zum Anrufen.
+3. **Unsere Leistungen** – Übersicht der wichtigsten Leistungen in einem übersichtlichen Raster:
+   - Kundendienst – regelmäßiger Service nach Herstellerempfehlung,
+   - Karosserie & Unfallinstandsetzung – Karosserie- und Unfallreparaturen,
+   - Reifendienst – Reifenwechsel und saisonaler Reifenwechsel,
+   - Klimaservice – Wartung und Befüllung der Klimaanlage.
+4. **Warum wir?** – persönliche, kompetente und zuverlässige Betreuung, Beratung direkt am Fahrzeug.
+5. **Warum Autowerkstatt Halle 7?** – ausführlichere Argumentation:
+   - persönlicher Kontakt und direkte Kommunikation mit dem Meister,
+   - fachliche Qualifikation (Kfz- und Karosserie-Meister, staatlich geprüfter Techniker),
+   - sorgfältige Arbeit und fachgerechte Reparaturen,
+   - faire Preise und transparente Absprachen,
+   - breites Leistungsangebot von der Diagnose bis zur Unfallreparatur,
+   - individuelle Lösungen für das jeweilige Fahrzeug.
+6. **Über uns** – kurze Vorstellung der Werkstatt und ihrer Leitung.
+7. **Öffnungszeiten / Termine** – Termine nach Vereinbarung.
+8. **Footer** – Telefon, E-Mail, Copyright und Links zu Impressum, Datenschutz und Kontakt.
+
+### Eigenständige Unterseiten
+
+Das Projekt enthält inzwischen auch vorbereitete Ordner für die einzelnen Unterseiten. Jede davon hat eine eigene `index.html`, eine eigene `style.css` und einen Ordner `img` für Bilder:
 
 ```text
-leistungen/    – stránka služeb
-uberUns/       – stránka o dílně
-galerie/       – fotogalerie
-kontakte/      – kontaktní stránka
-datenschutz/   – zásady ochrany osobních údajů
-impressum/     – právní údaje (Impressum)
+leistungen/    – Leistungsseite
+uberUns/       – Seite über die Werkstatt
+galerie/       – Fotogalerie
+kontakte/      – Kontaktseite
+datenschutz/   – Datenschutzerklärung
+impressum/     – rechtliche Angaben (Impressum)
 ```
 
-Tyto stránky jsou zatím připravené jako základ s hlavičkou, navigací, obsahem a patičkou. Jejich obsah je možné postupně doplňovat.
+Diese Seiten sind vorerst als Grundlage mit Header, Navigation, Inhalt und Footer vorbereitet. Ihr Inhalt kann schrittweise ergänzt werden.
 
 ---
 
-## Struktura projektu
+## Projektstruktur
 
 ```text
 AUTOWERKSTATTHALLE7/
 │
-├── index.html              # hlavní stránka webu
-├── style.css               # globální styly hlavní stránky
-├── script.js               # místo pro budoucí JavaScript
-├── error404.html           # vlastní stránka pro chybu 404
-├── server.html             # pomocná rozcestníková stránka s návrhy
-├── README.md               # tento dokument
+├── index.html              # Hauptseite der Website
+├── style.css               # globale Styles der Hauptseite
+├── script.js               # Platz für zukünftiges JavaScript
+├── error404.html           # eigene Seite für Fehler 404
+├── server.html             # Hilfsseite mit Vorschlägen
+├── README.md               # dieses Dokument
 │
-├── img/                    # obrázky hlavní stránky
+├── img/                    # Bilder der Hauptseite
 │   ├── banner.jpeg
 │   ├── klima.jpeg
 │   ├── kundendienst.jpeg
 │   ├── reifen.jpeg
 │   ├── unfall.jpeg
 │   ├── rovenaciRam.jpg
-│   ├── black/              # logo a banner v tmavé variantě
-│   └── white/              # logo v bílé variantě
+│   ├── black/              # Logo und Banner in dunkler Variante
+│   └── white/              # Logo in weißer Variante
 │
 ├── leistungen/
 │   ├── index.html
@@ -145,141 +145,141 @@ AUTOWERKSTATTHALLE7/
 │   ├── style.css
 │   └── img/
 │
-├── predloha/               # šablona pro tvorbu dalších stránek
+├── predloha/               # Vorlage für die Erstellung weiterer Seiten
 │   ├── predloha.html
 │   ├── style.css
 │   └── img/
 │
-├── navrhy/                 # alternativní vizuální návrhy (var1–var13)
+├── navrhy/                 # alternative visuelle Entwürfe (var1–var13)
 │   ├── var1/
 │   ├── var2/
 │   └── ...
 │
-└── documentation/          # podklady, brožury, překlady a poznámky
+└── documentation/          # Unterlagen, Broschüren, Übersetzungen und Notizen
 ```
 
-### Klíčové soubory
+### Wichtige Dateien
 
-| Soubor | Popis |
+| Datei | Beschreibung |
 | --- | --- |
-| `index.html` | Hlavní prezentace dílny, služby, výhody a kontakt. |
-| `style.css` | Veškeré styly hlavní stránky včetně proměnných a responzivity. |
-| `script.js` | Prázdný soubor připravený pro budoucí skripty. |
-| `error404.html` | Jednoduchá stránka pro neexistující adresy. |
-| `server.html` | Interní rozcestník na jednotlivé vizuální varianty. |
-| `predloha/predloha.html` | Základní šablona pro nové podstránky. |
-| `navrhy/` | Historické a experimentální varianty designu. |
-| `documentation/` | Dokumentace, PDF brožury a překladové podklady. |
+| `index.html` | Hauptpräsentation der Werkstatt, Leistungen, Vorteile und Kontakt. |
+| `style.css` | Alle Styles der Hauptseite inklusive Variablen und Responsivität. |
+| `script.js` | Leere Datei, vorbereitet für zukünftige Skripte. |
+| `error404.html` | Einfache Seite für nicht existierende Adressen. |
+| `server.html` | Internes Verzeichnis der einzelnen visuellen Varianten. |
+| `predloha/predloha.html` | Grundvorlage für neue Unterseiten. |
+| `navrhy/` | Historische und experimentelle Designvarianten. |
+| `documentation/` | Dokumentation, PDF-Broschüren und Übersetzungsunterlagen. |
 
 ---
 
-## Použité technologie
+## Verwendete Technologien
 
-Projekt je záměrně technologicky nenáročný. Nepoužívá žádný framework, bundler ani knihovnu, která by vyžadovala instalaci.
+Das Projekt ist bewusst technologisch anspruchslos. Es verwendet kein Framework, keinen Bundler und keine Bibliothek, die eine Installation erfordern würde.
 
-- **HTML5** – sémantická struktura stránek.
-- **CSS3** – vlastní styly, CSS proměnné, flexbox, grid, media queries.
-- **Vanilla JavaScript** – soubor `script.js` je připravený pro budoucí interaktivitu.
-- **Google Fonts** – písma `Archivo`, `Plus Jakarta Sans` a `Inter`.
-- **Vlastní obrázky** – fotografie služeb, loga a banner ve složce `img/`.
+- **HTML5** – semantische Struktur der Seiten.
+- **CSS3** – eigene Styles, CSS-Variablen, Flexbox, Grid, Media Queries.
+- **Vanilla JavaScript** – die Datei `script.js` ist für zukünftige Interaktivität vorbereitet.
+- **Google Fonts** – die Schriften `Archivo`, `Plus Jakarta Sans` und `Inter`.
+- **Eigene Bilder** – Fotos der Leistungen, Logos und Banner im Ordner `img/`.
 
-Výhody tohoto přístupu:
+Vorteile dieses Ansatzes:
 
-- nulová závislost na Node.js, npm nebo jiném ekosystému,
-- okamžité načtení a snadné ladění,
-- jednoduché nasazení na jakýkoliv hosting,
-- minimální riziko bezpečnostních zranitelností,
-- dlouhá životnost bez nutnosti pravidelných aktualizací závislostí.
+- keine Abhängigkeit von Node.js, npm oder einem anderen Ökosystem,
+- sofortiges Laden und einfaches Debugging,
+- einfaches Deployment auf jedem Hosting,
+- minimales Risiko für Sicherheitslücken,
+- lange Lebensdauer ohne regelmäßige Aktualisierung von Abhängigkeiten.
 
 ---
 
-## Design a vizuální styl
+## Design und visueller Stil
 
-Web používá tmavý, technický a prémiový vzhled s výrazným oranžovým akcentem. Design je definovaný pomocí CSS proměnných v `:root`, takže změna barevné palety je otázkou několika řádků.
+Die Website verwendet ein dunkles, technisches und hochwertiges Erscheinungsbild mit einem markanten orangefarbenen Akzent. Das Design ist über CSS-Variablen in `:root` definiert, sodass eine Änderung der Farbpalette nur wenige Zeilen erfordert.
 
-### Barevná paleta
+### Farbpalette
 
-| Proměnná | Hodnota | Použití |
+| Variable | Wert | Verwendung |
 | --- | --- | --- |
-| `--ink` | `#0b0d0f` | základní tmavé pozadí |
-| `--panel` | `#121518` | panely, hlavička, patička |
-| `--panel-2` | `#171b1f` | sekundární panely |
-| `--line` | `rgba(255,255,255,0.12)` | jemné linky a oddělovače |
-| `--text` | `#e8edf1` | hlavní text |
-| `--muted` | `#9aa3ab` | doplňkový a tlumený text |
-| `--accent` | `#ff5a1f` | oranžový akcent, hover stavy |
-| `--accent-dark` | `#d9430c` | tmavší varianta akcentu |
-| `--paper` | `#f4f5f6` | světlé plochy |
-| `--radius` | `14px` | zaoblení rohů |
+| `--ink` | `#0b0d0f` | grundlegender dunkler Hintergrund |
+| `--panel` | `#121518` | Panels, Header, Footer |
+| `--panel-2` | `#171b1f` | sekundäre Panels |
+| `--line` | `rgba(255,255,255,0.12)` | feine Linien und Trennungen |
+| `--text` | `#e8edf1` | Haupttext |
+| `--muted` | `#9aa3ab` | ergänzender und gedämpfter Text |
+| `--accent` | `#ff5a1f` | orangefarbener Akzent, Hover-Zustände |
+| `--accent-dark` | `#d9430c` | dunklere Variante des Akzents |
+| `--paper` | `#f4f5f6` | helle Flächen |
+| `--radius` | `14px` | Eckenrundung |
 
 ### Typografie
 
-- **Archivo** – výrazné nadpisy a logo,
-- **Plus Jakarta Sans** – doplňkové nadpisy,
-- **Inter** – běžný text, odstavce a navigace.
+- **Archivo** – markante Überschriften und Logo,
+- **Plus Jakarta Sans** – ergänzende Überschriften,
+- **Inter** – normaler Text, Absätze und Navigation.
 
-### Principy
+### Prinzipien
 
-- tmavé pozadí s jemnými přechody a linkami,
-- oranžová jako jediný výrazný akcent,
-- velké, sebevědomé nadpisy,
-- vzdušné rozestupy a čistá mřížka,
-- maximální šířka obsahu kolem `1100 px`,
-- plynulé hover přechody u odkazů a tlačítek.
+- dunkler Hintergrund mit feinen Verläufen und Linien,
+- Orange als einziger markanter Akzent,
+- große, selbstbewusste Überschriften,
+- luftige Abstände und ein klares Raster,
+- maximale Inhaltsbreite von etwa `1100 px`,
+- fließende Hover-Übergänge bei Links und Buttons.
 
 ---
 
-## Spuštění projektu
+## Projekt starten
 
-Protože jde o statický web, nepotřebujete žádnou instalaci ani build.
+Da es sich um eine statische Website handelt, ist weder eine Installation noch ein Build erforderlich.
 
-### 1. Otevření přímo v prohlížeči
+### 1. Direkt im Browser öffnen
 
-Stačí dvojkliknout na `index.html` nebo soubor otevřít v prohlížeči. Tento způsob je nejrychlejší, ale některé funkce prohlížeče se mohou chovat odlišně než na skutečném serveru.
+Es genügt, auf `index.html` zu doppelklicken oder die Datei im Browser zu öffnen. Diese Methode ist am schnellsten, jedoch können sich einige Browserfunktionen anders verhalten als auf einem echten Server.
 
 ### 2. VS Code + Live Server
 
-1. Otevřete složku projektu ve VS Code.
-2. Nainstalujte rozšíření **Live Server**.
-3. Klikněte pravým tlačítkem na `index.html` a zvolte **Open with Live Server**.
+1. Öffnen Sie den Projektordner in VS Code.
+2. Installieren Sie die Erweiterung **Live Server**.
+3. Klicken Sie mit der rechten Maustaste auf `index.html` und wählen Sie **Open with Live Server**.
 
 ### 3. Python
 
-Pokud máte nainstalovaný Python:
+Wenn Python installiert ist:
 
 ```bash
 python -m http.server 8000
 ```
 
-Poté otevřete `http://localhost:8000`.
+Öffnen Sie anschließend `http://localhost:8000`.
 
 ### 4. Node.js
 
-Pokud máte nainstalovaný Node.js:
+Wenn Node.js installiert ist:
 
 ```bash
 npx serve .
 ```
 
-Adresa bude vypsána v terminálu, obvykle `http://localhost:3000`.
+Die Adresse wird im Terminal ausgegeben, üblicherweise `http://localhost:3000`.
 
 ---
 
-## Stránky a navigace
+## Seiten und Navigation
 
-| Stránka | Soubor | Stav |
+| Seite | Datei | Status |
 | --- | --- | --- |
-| Start / Home | `index.html` | hotovo |
-| Leistungen | `leistungen/index.html` | základ připraven |
-| Über uns | `uberUns/index.html` | základ připraven |
-| Galerie | `galerie/index.html` | základ připraven |
-| Kontakte | `kontakte/index.html` | základ připraven |
-| Datenschutz | `datenschutz/index.html` | základ připraven |
-| Impressum | `impressum/index.html` | základ připraven |
-| Error 404 | `error404.html` | hotovo |
-| Interní rozcestník | `server.html` | pomocný soubor |
+| Start / Home | `index.html` | fertig |
+| Leistungen | `leistungen/index.html` | Grundlage vorbereitet |
+| Über uns | `uberUns/index.html` | Grundlage vorbereitet |
+| Galerie | `galerie/index.html` | Grundlage vorbereitet |
+| Kontakte | `kontakte/index.html` | Grundlage vorbereitet |
+| Datenschutz | `datenschutz/index.html` | Grundlage vorbereitet |
+| Impressum | `impressum/index.html` | Grundlage vorbereitet |
+| Error 404 | `error404.html` | fertig |
+| Internes Verzeichnis | `server.html` | Hilfsdatei |
 
-Navigace na hlavní stránce v současnosti odkazuje část položek na `error404.html`. Po dokončení obsahu podstránek je vhodné odkazy přepsat na skutečné cesty, například:
+Die Navigation auf der Hauptseite verweist derzeit bei einem Teil der Einträge auf `error404.html`. Nach Fertigstellung der Inhalte der Unterseiten ist es sinnvoll, die Links auf die tatsächlichen Pfade umzuschreiben, zum Beispiel:
 
 ```html
 <nav><a href="leistungen/index.html">Leistungen</a></nav>
@@ -290,190 +290,190 @@ Navigace na hlavní stránce v současnosti odkazuje část položek na `error40
 
 ---
 
-## Kontaktní údaje
+## Kontaktdaten
 
-Údaje použité v patičce webu:
+Im Footer der Website verwendete Angaben:
 
 - **Telefon:** `+49 174 3183987`
-- **E-mail:** `autowerkstatt.halle7@gmx.de`
-- **Lokalita:** Vohenstrauß, Německo
-- **Termíny:** po předchozí domluvě
+- **E-Mail:** `autowerkstatt.halle7@gmx.de`
+- **Standort:** Vohenstrauß, Deutschland
+- **Termine:** nach vorheriger Vereinbarung
 
-Telefon i e-mail jsou klikatelné (`tel:` a `mailto:`), takže na mobilu stačí jedno klepnutí.
-
----
-
-## Responzivita a dostupnost
-
-Web je navržený tak, aby fungoval na všech běžných velikostech obrazovky:
-
-- **Desktop** – plná šířka s maximálním obsahem a pohodlnou navigací,
-- **Tablet** – přizpůsobené rozestupy a zalamování navigace,
-- **Mobil** – zmenšené paddings, čitelné nadpisy a skládaná navigace.
-
-Mezi použité techniky patří:
-
-- `meta viewport` ve všech HTML souborech,
-- flexbox a grid pro pružné rozložení,
-- `clamp()` pro plynulou velikost nadpisů,
-- media queries pro menší obrazovky,
-- `overflow-x: hidden` jako pojistka proti vodorovnému scrollování.
-
-Pro budoucí rozvoj doporučujeme doplnit:
-
-- viditelné focus stavy pro klávesnicovou navigaci,
-- `aria-label` u ikonových tlačítek,
-- dostatečný kontrast textu vůči pozadí,
-- alternativní texty u všech obrázků,
-- respektování `prefers-reduced-motion` u animací.
+Telefon und E-Mail sind anklickbar (`tel:` und `mailto:`), sodass auf dem Smartphone ein einziger Tipp genügt.
 
 ---
 
-## SEO a výkon
+## Responsivität und Barrierefreiheit
 
-Projekt obsahuje základní meta tagy a popisný titulek. Pro produkční nasazení je vhodné doplnit:
+Die Website ist so gestaltet, dass sie auf allen gängigen Bildschirmgrößen funktioniert:
 
-- unikátní `<title>` a `<meta name="description">` pro každou podstránku,
-- Open Graph a Twitter Card metadata pro sdílení na sociálních sítích,
-- `favicon.ico` nebo sadu moderních ikon,
-- `sitemap.xml` a `robots.txt`,
-- strukturovaná data `LocalBusiness` ve formátu JSON-LD,
-- canonical URL,
-- optimální velikosti obrázků a formát WebP/AVIF,
-- lazy loading u obrázků pod prvním zobrazením.
+- **Desktop** – volle Breite mit maximalem Inhalt und komfortabler Navigation,
+- **Tablet** – angepasste Abstände und umbrechende Navigation,
+- **Mobil** – verkleinerte Paddings, lesbare Überschriften und gestapelte Navigation.
 
-Výkonnostní doporučení:
+Zu den verwendeten Techniken gehören:
 
-- převést velké JPEG soubory na WebP,
-- nastavit `loading="lazy"` a `decoding="async"`,
-- zvážit self-hosting fontů nebo `font-display: swap`,
-- minimalizovat počet HTTP požadavků,
-- průběžně kontrolovat Lighthouse skóre.
+- `meta viewport` in allen HTML-Dateien,
+- Flexbox und Grid für flexible Layouts,
+- `clamp()` für fließende Überschriftengrößen,
+- Media Queries für kleinere Bildschirme,
+- `overflow-x: hidden` als Absicherung gegen horizontales Scrollen.
 
----
+Für die zukünftige Weiterentwicklung empfehlen wir, Folgendes zu ergänzen:
 
-## Vývoj a konvence
-
-Projekt vznikal postupně a kombinuje české a německé názvy. Pokud budete pokračovat, doporučujeme držet se těchto pravidel:
-
-- **Obsah webu v němčině**, kód a dokumentace v češtině.
-- Pro nové stránky vycházet z `predloha/predloha.html`.
-- Pro každou podstránku používat vlastní složku s `index.html`, `style.css` a `img/`.
-- Barevné hodnoty brát z CSS proměnných, ne je psát natvrdo.
-- Zachovat tmavý vizuální styl a oranžový akcent.
-- Před commitem zkontrolovat odkazy a zobrazení na mobilu.
-- Velké experimenty a varianty designu ukládat do `navrhy/`, ne do produkční verze.
-
-### Doporučený postup přidání nové stránky
-
-1. Zkopírujte složku `predloha/` a přejmenujte ji.
-2. Upravte `index.html` – titulek, obsah, navigaci.
-3. Doplňte obrázky do její složky `img/`.
-4. Přidejte odkaz do navigace na hlavní stránce.
-5. Ověřte relativní cesty (`../img/`, `../style.css`).
-6. Otestujte na desktopu i mobilu.
+- sichtbare Fokus-Zustände für die Tastaturnavigation,
+- `aria-label` bei Icon-Buttons,
+- ausreichenden Kontrast des Textes gegenüber dem Hintergrund,
+- alternative Texte bei allen Bildern,
+- Berücksichtigung von `prefers-reduced-motion` bei Animationen.
 
 ---
 
-## Roadmapa
+## SEO und Performance
 
-- [x] Základní jednostránková prezentace.
-- [x] Sekce služeb, výhod a představení dílny.
-- [x] Kontaktní údaje a patička.
-- [x] Vytvoření složek podstránek s `index.html`, `style.css` a `img/`.
-- [ ] Doplnit skutečný obsah podstránek.
-- [ ] Propojit navigaci na hlavní stránce s novými podstránkami.
-- [ ] Vytvořit fotogalerii s lightboxem.
-- [ ] Přidat kontaktní formulář s validací.
-- [ ] Dokončit právní texty (Impressum, Datenschutz).
-- [ ] Optimalizovat obrázky a převést je do WebP.
-- [ ] Přidat favicon a metadata pro sdílení.
-- [ ] Vytvořit `sitemap.xml` a `robots.txt`.
-- [ ] Zkontrolovat přístupnost a Lighthouse skóre.
-- [ ] Odstranit nebo skrýt interní soubory (`navrhy/`, `server.html`) z produkce.
-- [ ] Nasadit web na vlastní doménu.
+Das Projekt enthält grundlegende Meta-Tags und einen beschreibenden Titel. Für den produktiven Einsatz ist es sinnvoll, Folgendes zu ergänzen:
 
----
+- eindeutige `<title>` und `<meta name="description">` für jede Unterseite,
+- Open-Graph- und Twitter-Card-Metadaten für das Teilen in sozialen Netzwerken,
+- `favicon.ico` oder ein Set moderner Icons,
+- `sitemap.xml` und `robots.txt`,
+- strukturierte Daten `LocalBusiness` im JSON-LD-Format,
+- Canonical-URL,
+- optimale Bildgrößen und das Format WebP/AVIF,
+- Lazy Loading bei Bildern unterhalb des ersten Sichtbereichs.
 
-## Dokumentace
+Performance-Empfehlungen:
 
-Složka `documentation/` obsahuje podklady, které nejsou součástí samotného webu, ale slouží jako zdroj informací a inspirace:
-
-- PDF brožury výrobců a vybavení,
-- přeložené dokumenty,
-- poznámky k obsahu a nápadům,
-- tabulky barev a chybějících částí,
-- textové poznámky k projektu.
-
-Tyto soubory nejsou potřeba pro běh webu a při nasazení je vhodné je z produkční větve vynechat.
+- große JPEG-Dateien in WebP umwandeln,
+- `loading="lazy"` und `decoding="async"` setzen,
+- Self-Hosting der Schriften oder `font-display: swap` erwägen,
+- die Anzahl der HTTP-Anfragen minimieren,
+- den Lighthouse-Score regelmäßig prüfen.
 
 ---
 
-## Nasazení
+## Entwicklung und Konventionen
+
+Das Projekt entstand schrittweise und kombiniert tschechische und deutsche Bezeichnungen. Wenn Sie es fortsetzen, empfehlen wir, sich an diese Regeln zu halten:
+
+- **Website-Inhalte auf Deutsch**, Code und Dokumentation auf Tschechisch.
+- Für neue Seiten von `predloha/predloha.html` ausgehen.
+- Für jede Unterseite einen eigenen Ordner mit `index.html`, `style.css` und `img/` verwenden.
+- Farbwerte aus den CSS-Variablen beziehen, nicht fest im Code schreiben.
+- Den dunklen visuellen Stil und den orangefarbenen Akzent beibehalten.
+- Vor dem Commit Links und die Darstellung auf dem Smartphone prüfen.
+- Große Experimente und Designvarianten in `navrhy/` ablegen, nicht in der Produktionsversion.
+
+### Empfohlenes Vorgehen beim Hinzufügen einer neuen Seite
+
+1. Kopieren Sie den Ordner `predloha/` und benennen Sie ihn um.
+2. Bearbeiten Sie `index.html` – Titel, Inhalt, Navigation.
+3. Ergänzen Sie Bilder im zugehörigen Ordner `img/`.
+4. Fügen Sie einen Link in der Navigation der Hauptseite hinzu.
+5. Prüfen Sie die relativen Pfade (`../img/`, `../style.css`).
+6. Testen Sie auf Desktop und Smartphone.
+
+---
+
+## Roadmap
+
+- [x] Grundlegende einseitige Präsentation.
+- [x] Bereiche für Leistungen, Vorteile und Vorstellung der Werkstatt.
+- [x] Kontaktdaten und Footer.
+- [x] Erstellung der Unterseiten-Ordner mit `index.html`, `style.css` und `img/`.
+- [ ] Tatsächliche Inhalte der Unterseiten ergänzen.
+- [ ] Navigation der Hauptseite mit den neuen Unterseiten verknüpfen.
+- [ ] Fotogalerie mit Lightbox erstellen.
+- [ ] Kontaktformular mit Validierung hinzufügen.
+- [ ] Rechtliche Texte fertigstellen (Impressum, Datenschutz).
+- [ ] Bilder optimieren und in WebP umwandeln.
+- [ ] Favicon und Metadaten für das Teilen hinzufügen.
+- [ ] `sitemap.xml` und `robots.txt` erstellen.
+- [ ] Barrierefreiheit und Lighthouse-Score prüfen.
+- [ ] Interne Dateien (`navrhy/`, `server.html`) aus der Produktion entfernen oder verbergen.
+- [ ] Website auf eigener Domain deployen.
+
+---
+
+## Dokumentation
+
+Der Ordner `documentation/` enthält Unterlagen, die nicht Teil der Website selbst sind, aber als Informations- und Inspirationsquelle dienen:
+
+- PDF-Broschüren von Herstellern und Ausstattung,
+- übersetzte Dokumente,
+- Notizen zu Inhalten und Ideen,
+- Tabellen zu Farben und fehlenden Teilen,
+- textliche Notizen zum Projekt.
+
+Diese Dateien sind für den Betrieb der Website nicht erforderlich und sollten beim Deployment aus dem Produktionszweig ausgeschlossen werden.
+
+---
+
+## Deployment
 
 ### GitHub Pages
 
-1. Nahrajte projekt do repozitáře na GitHubu.
-2. V nastavení repozitáře otevřete **Settings → Pages**.
-3. Jako zdroj zvolte větev `main` a složku `/ (root)`.
-4. Uložte nastavení a počkejte na vygenerování adresy.
+1. Laden Sie das Projekt in ein Repository auf GitHub hoch.
+2. Öffnen Sie in den Repository-Einstellungen **Settings → Pages**.
+3. Wählen Sie als Quelle den Branch `main` und den Ordner `/ (root)`.
+4. Speichern Sie die Einstellungen und warten Sie auf die Generierung der Adresse.
 
 ### Netlify
 
-1. Přihlaste se na Netlify.
-2. Zvolte **Add new site → Import an existing project**.
-3. Připojte GitHub repozitář.
-4. Build command ponechte prázdný, publish directory nastavte na `.`.
+1. Melden Sie sich bei Netlify an.
+2. Wählen Sie **Add new site → Import an existing project**.
+3. Verbinden Sie das GitHub-Repository.
+4. Lassen Sie das Build command leer und setzen Sie das Publish directory auf `.`.
 
-### Klasický hosting
+### Klassisches Hosting
 
-Stačí obsah repozitáře nahrát přes FTP do kořene webu. Ujistěte se, že `index.html` leží přímo v kořeni a všechny relativní cesty zůstaly zachované.
+Laden Sie einfach den Inhalt des Repositories per FTP in das Wurzelverzeichnis der Website hoch. Stellen Sie sicher, dass `index.html` direkt im Wurzelverzeichnis liegt und alle relativen Pfade erhalten bleiben.
 
-### Vlastní doména
+### Eigene Domain
 
-Po nasazení doporučujeme nastavit:
+Nach dem Deployment empfehlen wir, Folgendes einzurichten:
 
-- DNS záznamy podle poskytovatele hostingu,
-- HTTPS certifikát (u GitHub Pages, Netlify i Vercelu bývá automatický),
-- přesměrování z `www` na doménu bez `www` nebo naopak,
-- aktualizaci canonical URL a Open Graph metadat.
+- DNS-Einträge gemäß dem Hosting-Anbieter,
+- HTTPS-Zertifikat (bei GitHub Pages, Netlify und Vercel in der Regel automatisch),
+- Weiterleitung von `www` auf die Domain ohne `www` oder umgekehrt,
+- Aktualisierung der Canonical-URL und der Open-Graph-Metadaten.
 
 ---
 
-## Přispívání
+## Mitwirken
 
-Projekt je malý a udržovaný primárně autorem. Pokud chcete přispět:
+Das Projekt ist klein und wird primär vom Autor gepflegt. Wenn Sie beitragen möchten:
 
-1. Vytvořte novou větev s výstižným názvem.
-2. Proveďte změny v malých a srozumitelných commitech.
-3. Ověřte, že web funguje lokálně a odkazy nikam nevedou do prázdna.
-4. Otevřete pull request s krátkým popisem změny.
-5. U vizuálních změn přiložte screenshot před a po.
+1. Erstellen Sie einen neuen Branch mit einem aussagekräftigen Namen.
+2. Nehmen Sie Änderungen in kleinen und verständlichen Commits vor.
+3. Stellen Sie sicher, dass die Website lokal funktioniert und keine Links ins Leere führen.
+4. Öffnen Sie einen Pull Request mit einer kurzen Beschreibung der Änderung.
+5. Fügen Sie bei visuellen Änderungen einen Screenshot vorher und nachher bei.
 
-Doporučené formáty commit zpráv:
+Empfohlene Formate für Commit-Nachrichten:
 
 ```text
-feat: přidána fotogalerie
-fix: opraven odkaz v navigaci
-style: úprava barev a rozestupů
-docs: aktualizace README
+feat: Fotogalerie hinzugefügt
+fix: Link in der Navigation korrigiert
+style: Anpassung von Farben und Abständen
+docs: README aktualisiert
 ```
 
 ---
 
-## Autor a licence
+## Autor und Lizenz
 
-Projekt vytvořil a spravuje **Yrusho** pro reálné použití autoservisem Autowerkstatt Halle 7.
+Das Projekt wurde von **Yrusho** erstellt und wird für die reale Nutzung durch die Autowerkstatt Halle 7 gepflegt.
 
-Repozitář: [github.com/Yrusho/AUTOWERKSTATTHALLE7](https://github.com/Yrusho/AUTOWERKSTATTHALLE7)
+Repository: [github.com/Yrusho/AUTOWERKSTATTHALLE7](https://github.com/Yrusho/AUTOWERKSTATTHALLE7)
 
-Tento projekt je určený pro konkrétní komerční web. Pokud není výslovně uvedeno jinak, nejsou zdrojové soubory, fotografie ani texty poskytovány pod open-source licencí a všechna práva zůstávají vyhrazena. Pro použití částí projektu je nutné získat svolení autora.
+Dieses Projekt ist für eine konkrete kommerzielle Website bestimmt. Sofern nicht ausdrücklich anders angegeben, werden die Quelldateien, Fotografien und Texte nicht unter einer Open-Source-Lizenz bereitgestellt, und alle Rechte bleiben vorbehalten. Für die Nutzung von Teilen des Projekts ist die Zustimmung des Autors erforderlich.
 
 ---
 
-## Poděkování
+## Danksagung
 
-Díky všem, kteří se podíleli na tvorbě podkladů, překladů, fotografií a zpětné vazbě k designu. Zvláštní poděkování patří rodině a přátelům, kteří projekt podporovali při jeho vzniku.
+Danke an alle, die an der Erstellung von Unterlagen, Übersetzungen, Fotografien und Feedback zum Design mitgewirkt haben. Ein besonderer Dank gilt der Familie und Freunden, die das Projekt bei seiner Entstehung unterstützt haben.
 
 ---
 
