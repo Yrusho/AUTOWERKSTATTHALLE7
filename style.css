@@ -62,8 +62,8 @@ header{
     bottom: 0;
     left: 50%;
     transform: translateX(-50%);
-    width: 600px;
-    height: 5px;
+    width: 1500px;
+    height: 3px;
     background-color: #212121;
 }
 
@@ -121,18 +121,6 @@ body main{
     margin-left: 100px;
 }
 
-#uvodNadpis{
-    font-family: 'Helvetica Neue', sans-serif;
-    font-size: 2.5rem;
-    font-weight: 700;
-    color: #e6e6e8;
-    line-height: 1.2;
-    margin-bottom: -10px;
-    display: flex;
-    height: 300px;
-    width: 250px;
-}
-
 #uvod h2{
     margin-top: -20px;
     color: #e8edf1;
@@ -170,7 +158,7 @@ body main{
             rgba(0, 0, 0, 0.85) 0%, 
             rgba(0, 0, 0, 0.6) 100%, 
             rgba(0, 0, 0, 0.4) 100%), 
-        url('img/banner.jpeg');
+        url('img/lambo.jpeg');
         
     background-size: cover;
     background-position: center;
@@ -217,8 +205,9 @@ main {
     line-height: 1.2;
     margin-bottom: 1.5rem;
     display: flex;
-    height: 300px;
-    width: 250px;
+
+    width: 720px;
+    height: 280px;
 
     font-size: 300%;
     font-family: 'Poppins', sans-serif;
@@ -264,6 +253,18 @@ main {
     transform: scale(1.05);
 }
 
+#sluzba5:hover{
+    transform: scale(1.05);
+}
+
+#sluzba6:hover{
+    transform: scale(1.05);
+}
+
+#sluzba7:hover{
+    transform: scale(1.05);
+}
+
 /* ----------------  sluzby animace ------------*/
 
 #sluzba1{
@@ -289,6 +290,8 @@ main {
     background-position: center;
     background-repeat: no-repeat;
     color: #ebebeb;
+
+    height: 600px;
 }
 
 /*nastaveni sluzeb 1*/
@@ -321,19 +324,21 @@ main {
             rgba(0, 0, 0, 0.9) 400px, 
             rgba(0, 0, 0, 0.9) 600px,
             rgba(0, 0, 0, 0.2) 100%), 
-        url('img/unfall.jpeg');
+        url('img/fehler-diagnose-hamburg_7.jpg');
         
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     color: #ebebeb;
+
+    height: 600px;
 }
 
 /*nastaveni sluzeb 2*/
 #sluzba2 p{
     font-family: 'Poppins', sans-serif;
     font-weight: 900; 
-    font-size: 35px;
+    font-size: 50px;
     text-transform: uppercase;
 
     height: 30%;
@@ -365,6 +370,8 @@ main {
     background-position: center;
     background-repeat: no-repeat;
     color: #ebebeb;
+
+    height: 600px;
 }
 
 /*nastaveni sluzeb 3*/
@@ -397,16 +404,138 @@ main {
             rgba(0, 0, 0, 0.9) 400px, 
             rgba(0, 0, 0, 0.9) 600px,
             rgba(0, 0, 0, 0.2) 100%), 
-        url('img/kundendienst.jpeg');
+        url('img/klima0.jpeg');
         
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     color: #ebebeb;
+
+    height: 600px;
 }
 
 /*nastaveni sluzeb 4*/
 #sluzba4 p{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 900; 
+    font-size: 50px;
+    text-transform: uppercase;
+
+    height: 30%;
+    width: 30%;
+    padding: 50px;
+    border-radius: 10px;
+}
+
+#sluzba5{
+    transition: transform 0.5s ease-in-out;
+
+    width: 100%;
+    box-sizing: border-box;
+    padding-left: 100px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+    background-image: 
+        linear-gradient(to right, 
+            rgba(0, 0, 0, 1) 0, 
+            rgba(0, 0, 0, 1) 0px, 
+            rgba(0, 0, 0, 0.9) 400px, 
+            rgba(0, 0, 0, 0.4) 1000px,
+            rgba(0, 0, 0, 0.2) 100%), 
+        url('img/bremsen.jpeg');
+        
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #ebebeb;
+
+    height: 600px;
+}
+
+/*nastaveni sluzeb 5*/
+#sluzba5 p{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 900; 
+    font-size: 50px;
+    text-transform: uppercase;
+
+    height: 30%;
+    width: 30%;
+    padding: 50px;
+    border-radius: 10px;
+}
+
+#sluzba6{
+    transition: transform 0.5s ease-in-out;
+
+    width: 100%;
+    box-sizing: border-box;
+    padding-left: 100px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+    background-image: 
+        linear-gradient(to left, 
+            rgba(0, 0, 0, 1) 0, 
+            rgba(0, 0, 0, 1) 0px, 
+            rgba(0, 0, 0, 0.9) 400px, 
+            rgba(0, 0, 0, 0.9) 600px,
+            rgba(0, 0, 0, 0.2) 100%), 
+        url('img/unfall0.jpg');
+        
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #ebebeb;
+
+    height: 600px;
+}
+
+/*nastaveni sluzeb 6*/
+#sluzba6 p{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 900; 
+    font-size: 50px;
+    text-transform: uppercase;
+
+    height: 30%;
+    width: 30%;
+    padding: 50px;
+    border-radius: 10px;
+}
+
+#sluzba7{
+    transition: transform 0.5s ease-in-out;
+
+    width: 100%;
+    box-sizing: border-box;
+    padding-left: 100px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+    background-image: 
+        linear-gradient(to right, 
+            rgba(0, 0, 0, 1) 0, 
+            rgba(0, 0, 0, 1) 0px, 
+            rgba(0, 0, 0, 0.9) 400px, 
+            rgba(0, 0, 0, 0.4) 1000px,
+            rgba(0, 0, 0, 0.2) 100%), 
+        url('img/haau.jpeg');
+        
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #ebebeb;
+
+    height: 600px;
+}
+
+/*nastaveni sluzeb 7*/
+#sluzba7 p{
     font-family: 'Poppins', sans-serif;
     font-weight: 900; 
     font-size: 50px;
@@ -478,35 +607,31 @@ main {
     text-transform: uppercase;
 }
 
-#duvody {
-    position: relative;
-    z-index: 1;
-    margin: 0;
-    color: #201307;
-    font-size: clamp(1.02rem, 1.7vw, 1.35rem);
-    font-weight: 600;
-    margin-bottom: 5px;
-}
-
-#vice {
-    position: relative;
-    z-index: 1;
-    display: inline-block;
-    margin: 26px 0 0;
-    padding: 12px 26px;
-    border: 2px solid var(--ink);
+#cislo {
+    border: 2px solid var(--paper);
     border-radius: 999px;
-    color: var(--ink);
+    color: var(--paper);
     font-size: 0.8rem;
     font-weight: 800;
     letter-spacing: 0.08em;
     text-transform: uppercase;
     transition: background 0.2s ease, color 0.2s ease;
+    text-align: center;
+    font-size: 150%;
+
+    margin-bottom: 100px;
+    margin-left: 100px;
+    margin-right: 800px;
+
+    padding-left: 200px;
+    padding-right: 200px;
+    padding-top: 50px;
+    padding-bottom: 50px;
 }
 
-#vice:hover {
-    background: var(--ink);
-    color: var(--text);
+#cislo:hover {
+    background: var(--paper);
+    color: var(--ink);
 }
 
 /*body proc my*/
@@ -622,14 +747,29 @@ main {
     position: relative;
     z-index: 1;
     margin: 0;
-    color: #171b1f;
-    font-size: 100%;
+    color: #201307;
+    font-size: clamp(1.02rem, 1.7vw, 1.35rem);
     font-weight: 600;
     margin-bottom: 5px;
 }
 
 /* ---------------- About / hours ---------------- */
 
+#oNas h1{
+    height: auto;
+    margin: 0 auto;
+    padding: 0 clamp(22px, 6vw, 90px) 22px;
+    border: 0;
+    color: #ffffff;
+    font-family: 'Archivo', sans-serif;
+    font-size: 64px;
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: -0.03em;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 50px;
+}
 
 /* -------------------- Footer --------------- */
 
@@ -646,9 +786,14 @@ footer{
 }
 
 #termin{
-    font-size: 250%;
-    height: auto;
-    width: 600px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 900; 
+    font-size: 50px;
+    text-transform: uppercase;
+    padding: 50px;
+    border-radius: 10px;
+
+    width: 1200px;
 }
 
 .kontakty{
