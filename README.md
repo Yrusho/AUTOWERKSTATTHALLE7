@@ -270,12 +270,12 @@ Die Adresse wird im Terminal ausgegeben, üblicherweise `http://localhost:3000`.
 | Seite | Datei | Status |
 | --- | --- | --- |
 | Start / Home | `index.html` | fertig |
-| Leistungen | `leistungen/index.html` | Grundlage vorbereitet |
-| Über uns | `uberUns/index.html` | Grundlage vorbereitet |
-| Galerie | `galerie/index.html` | Grundlage vorbereitet |
-| Kontakte | `kontakte/index.html` | Grundlage vorbereitet |
-| Datenschutz | `datenschutz/index.html` | Grundlage vorbereitet |
-| Impressum | `impressum/index.html` | Grundlage vorbereitet |
+| Leistungen | `leistungen/index.html` | fertig |
+| Über uns | `uberUns/index.html` | fertig |
+| Galerie | `galerie/index.html` | fertig (Lightbox) |
+| Kontakte | `kontakte/index.html` | fertig (Formular öffnet E-Mail-Programm) |
+| Datenschutz | `datenschutz/index.html` | Text fertig, Platzhalter ergänzen |
+| Impressum | `impressum/index.html` | Text fertig, Platzhalter ergänzen |
 | Error 404 | `error404.html` | fertig |
 | Internes Verzeichnis | `server.html` | Hilfsdatei |
 
@@ -381,11 +381,11 @@ Das Projekt entstand schrittweise und kombiniert tschechische und deutsche Bezei
 - [x] Bereiche für Leistungen, Vorteile und Vorstellung der Werkstatt.
 - [x] Kontaktdaten und Footer.
 - [x] Erstellung der Unterseiten-Ordner mit `index.html`, `style.css` und `img/`.
-- [ ] Tatsächliche Inhalte der Unterseiten ergänzen.
-- [ ] Navigation der Hauptseite mit den neuen Unterseiten verknüpfen.
-- [ ] Fotogalerie mit Lightbox erstellen.
-- [ ] Kontaktformular mit Validierung hinzufügen.
-- [ ] Rechtliche Texte fertigstellen (Impressum, Datenschutz).
+- [x] Tatsächliche Inhalte der Unterseiten ergänzen.
+- [x] Navigation der Hauptseite mit den neuen Unterseiten verknüpfen.
+- [x] Fotogalerie mit Lightbox erstellen.
+- [x] Kontaktformular mit Validierung hinzufügen (öffnet E-Mail-Programm).
+- [ ] Rechtliche Texte fertigstellen (Platzhalter für USt-IdNr. und Hosting ergänzen).
 - [ ] Bilder optimieren und in WebP umwandeln.
 - [ ] Favicon und Metadaten für das Teilen hinzufügen.
 - [ ] `sitemap.xml` und `robots.txt` erstellen.

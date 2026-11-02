@@ -1,29 +1,132 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="de">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Autowerkstatt Halle 7 | Kfz- und Karosserie-Werkstatt Vohenstrauß</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Kontakt | Autowerkstatt Halle 7 Vohenstrauß</title>
+    <meta name="description" content="Kontakt zur Autowerkstatt Halle 7 in Vohenstrauß: Am Michlbach 7, Telefon 0174 3183987, E-Mail autowerkstatt.halle7@gmx.de. Termine nach Vereinbarung.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="../style.css">
 </head>
-<body>
+<body class="subpage">
     <header id="banner">
-        <h1>Autowerkstatt Halle 7</h1>
-        <a href="index.html"><img src="img/black/logoBlack.png" alt="logo" id=""></a>
-        <p id="slogan">MECHANICS-SUPERIOR-TECHNOLOGY</p>
-        <nav><a href="">Start</a></nav>
-        <nav><a href="">Leistungen</a></nav>
-        <nav><a href="">Über uns</a></nav>
-        <nav><a href="">Galerie</a></nav>
-        <nav><a href="">Kontakte</a></nav>
+        <div id="zacatek">
+            <a href="../index.html"><img src="../img/black/logoBlack1.png" alt="Autowerkstatt Halle 7 Logo" id="cerneLogo"></a>
+        </div>
+        <div id="navigace">
+            <nav><a href="../index.html">Start</a></nav>
+            <nav><a href="../leistungen/index.html">Leistungen</a></nav>
+            <nav><a href="../uberUns/index.html">Über uns</a></nav>
+            <nav><a href="../galerie/index.html">Galerie</a></nav>
+            <nav><a href="../kontakte/index.html" class="active">Kontakte</a></nav>
+        </div>
     </header>
+
     <main>
-        
+        <section class="page-hero page-hero--kontakt">
+            <p class="page-hero__eyebrow">Autowerkstatt Halle 7</p>
+            <h1>Kontakt</h1>
+            <p>Rufen Sie an oder schreiben Sie uns – wir melden uns zeitnah. Termine vereinbaren wir gerne telefonisch.</p>
+        </section>
+
+        <section class="page-section">
+            <h2 class="section-heading">So erreichen Sie uns</h2>
+            <p class="section-lead">Sie finden uns in Vohenstrauß. Für eine schnelle Terminabsprache ist der Telefonanruf der beste Weg.</p>
+
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <span class="contact-card__label">Telefon</span>
+                    <p><a href="tel:+491743183987">0174 3183987</a></p>
+                </div>
+
+                <div class="contact-card">
+                    <span class="contact-card__label">E-Mail</span>
+                    <p><a href="mailto:autowerkstatt.halle7@gmx.de">autowerkstatt.halle7@gmx.de</a></p>
+                </div>
+
+                <div class="contact-card">
+                    <span class="contact-card__label">Adresse</span>
+                    <p>Autowerkstatt Halle 7<br>Bernd Wilhelm<br>Am Michlbach 7<br>92648 Vohenstrauß</p>
+                </div>
+
+                <div class="contact-card">
+                    <span class="contact-card__label">Termine</span>
+                    <p>Termine nach Vereinbarung.<br>Bitte rufen Sie vorab an.</p>
+                </div>
+            </div>
+
+            <div class="map-wrap">
+                <iframe
+                    src="https://www.google.com/maps?q=Am%20Michlbach%207%2C%2092648%20Vohenstrau%C3%9F&amp;output=embed"
+                    title="Standort der Autowerkstatt Halle 7 auf Google Maps"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section class="page-section page-section--tight">
+            <h2 class="section-heading">Termin anfragen</h2>
+            <p class="section-lead">Schreiben Sie uns kurz, worum es geht. Das Formular öffnet Ihr E-Mail-Programm mit den eingegebenen Daten.</p>
+
+            <form class="contact-form" action="mailto:autowerkstatt.halle7@gmx.de" method="post" enctype="text/plain" data-contact-form>
+                <div class="form-field">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="email">E-Mail</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="phone">Telefon</label>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel">
+                </div>
+
+                <div class="form-field">
+                    <label for="vehicle">Fahrzeug</label>
+                    <input type="text" id="vehicle" name="vehicle" placeholder="Marke, Modell, Baujahr">
+                </div>
+
+                <div class="form-field form-field--full">
+                    <label for="message">Nachricht</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+
+                <div class="form-field form-field--full">
+                    <label class="form-check" for="privacy">
+                        <input type="checkbox" id="privacy" name="privacy" required>
+                        <span>Ich habe die <a href="../datenschutz/index.html">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Daten zu.</span>
+                    </label>
+                </div>
+
+                <button type="submit">Nachricht senden</button>
+            </form>
+
+            <div class="note-box">
+                <strong>Hinweis:</strong> Das Formular versendet keine Daten an einen Server. Es öffnet Ihr E-Mail-Programm, damit Sie die Nachricht selbst prüfen und absenden können.
+            </div>
+        </section>
+
+        <div class="cta-band">
+            <h2>Lieber direkt sprechen?</h2>
+            <a href="tel:+491743183987">Jetzt anrufen</a>
+        </div>
     </main>
+
     <footer>
-        <p>Sie haben einen Terminwunsch? Rufen Sie einfach an: 0174 3183987</p>
-        <p>© 2026 Autowerkstatt Halle 7 · Impressum · Datenschutz</p>
+        <p id="termin">Sie haben einen Terminwunsch? Rufen Sie einfach an:</p>
+        <a href="tel:+491743183987"><p id="cislo">1743183987</p></a>
+        <p class="kontakty1"><a href="mailto:autowerkstatt.halle7@gmx.de">E-mail: autowerkstatt.halle7@gmx.de</a></p>
+        <p id="impressumId">© 2026 Autowerkstatt Halle 7 · Impressum · Datenschutz</p>
+
+        <a href="../impressum/index.html" class="impressumClass">Impressum</a>
+        <a href="../datenschutz/index.html" class="impressumClass">Datenschutz</a>
+        <a href="../kontakte/index.html" class="impressumClass">Kontakt</a>
     </footer>
 </body>
-<script src="script.js"></script>
+<script src="../script.js"></script>
 </html>

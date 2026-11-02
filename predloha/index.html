@@ -1,29 +1,74 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="de">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Autowerkstatt Halle 7 | Kfz- und Karosserie-Werkstatt Vohenstrauß</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Vorlage | Autowerkstatt Halle 7 Vohenstrauß</title>
+    <meta name="description" content="Vorlage für neue Unterseiten der Autowerkstatt Halle 7.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="../style.css">
 </head>
-<body>
+<body class="subpage">
     <header id="banner">
-        <h1>Autowerkstatt Halle 7</h1>
-        <a href="index.html"><img src="img/black/logoBlack.png" alt="logo" id=""></a>
-        <p id="slogan">MECHANICS-SUPERIOR-TECHNOLOGY</p>
-        <nav><a href="">Start</a></nav>
-        <nav><a href="">Leistungen</a></nav>
-        <nav><a href="">Über uns</a></nav>
-        <nav><a href="">Galerie</a></nav>
-        <nav><a href="">Kontakte</a></nav>
+        <div id="zacatek">
+            <a href="../index.html"><img src="../img/black/logoBlack1.png" alt="Autowerkstatt Halle 7 Logo" id="cerneLogo"></a>
+        </div>
+        <div id="navigace">
+            <nav><a href="../index.html">Start</a></nav>
+            <nav><a href="../leistungen/index.html">Leistungen</a></nav>
+            <nav><a href="../uberUns/index.html">Über uns</a></nav>
+            <nav><a href="../galerie/index.html">Galerie</a></nav>
+            <nav><a href="../kontakte/index.html">Kontakte</a></nav>
+        </div>
     </header>
+
     <main>
-        
+        <section class="page-hero page-hero--plain">
+            <p class="page-hero__eyebrow">Vorlage</p>
+            <h1>Seitentitel</h1>
+            <p>Kurze Einleitung für die neue Unterseite. Diesen Text durch den tatsächlichen Inhalt ersetzen.</p>
+        </section>
+
+        <section class="page-section">
+            <h2 class="section-heading">Abschnittstitel</h2>
+            <p class="section-lead">Einleitender Text zum Abschnitt.</p>
+
+            <div class="service-grid">
+                <article class="service-card">
+                    <span class="service-card__num">01</span>
+                    <h2>Karte 1</h2>
+                    <p>Beschreibung der Karte.</p>
+                </article>
+                <article class="service-card">
+                    <span class="service-card__num">02</span>
+                    <h2>Karte 2</h2>
+                    <p>Beschreibung der Karte.</p>
+                </article>
+                <article class="service-card">
+                    <span class="service-card__num">03</span>
+                    <h2>Karte 3</h2>
+                    <p>Beschreibung der Karte.</p>
+                </article>
+            </div>
+        </section>
+
+        <div class="cta-band">
+            <h2>Bereit für einen Termin?</h2>
+            <a href="tel:+491743183987">Jetzt anrufen</a>
+        </div>
     </main>
+
     <footer>
-        <p>Sie haben einen Terminwunsch? Rufen Sie einfach an: 0174 3183987</p>
-        <p>© 2026 Autowerkstatt Halle 7 · Impressum · Datenschutz</p>
+        <p id="termin">Sie haben einen Terminwunsch? Rufen Sie einfach an:</p>
+        <a href="tel:+491743183987"><p id="cislo">1743183987</p></a>
+        <p class="kontakty1"><a href="mailto:autowerkstatt.halle7@gmx.de">E-mail: autowerkstatt.halle7@gmx.de</a></p>
+        <p id="impressumId">© 2026 Autowerkstatt Halle 7 · Impressum · Datenschutz</p>
+
+        <a href="../impressum/index.html" class="impressumClass">Impressum</a>
+        <a href="../datenschutz/index.html" class="impressumClass">Datenschutz</a>
+        <a href="../kontakte/index.html" class="impressumClass">Kontakt</a>
     </footer>
 </body>
-<script src="script.js"></script>
+<script src="../script.js"></script>
 </html>
