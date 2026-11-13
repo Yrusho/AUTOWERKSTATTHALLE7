@@ -103,6 +103,30 @@
                     </label>
                 </div>
 
+                <div class="form-field form-field--full">
+                    <label for="captcha">Sicherheitsprüfung</label>
+                    <div class="captcha" data-captcha>
+                        <div class="captcha__widget">
+                            <label class="captcha__verify" for="captcha-verify">
+                                <input type="checkbox" id="captcha-verify" data-captcha-verify>
+                                <span class="captcha__box" aria-hidden="true"></span>
+                                <span class="captcha__verify-text">Ich bin kein Roboter</span>
+                            </label>
+                            <span class="captcha__brand">CAPTCHA</span>
+                        </div>
+
+                        <div class="captcha__challenge" data-captcha-challenge hidden>
+                            <div class="captcha__image">
+                                <canvas class="captcha__canvas" data-captcha-canvas width="640" height="220" aria-hidden="true"></canvas>
+                                <button type="button" class="captcha__refresh" data-captcha-refresh aria-label="Neuen Code anzeigen" title="Neuen Code anzeigen">&#8635;</button>
+                            </div>
+                            <input type="text" id="captcha" name="captcha" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Code eingeben" aria-describedby="captcha-hint">
+                        </div>
+                    </div>
+                    <p class="form-hint" id="captcha-hint">Bitte bestätigen Sie, dass Sie kein Roboter sind, und geben Sie den abgebildeten Code ein.</p>
+                    <p class="form-error" data-captcha-error role="alert" hidden>Bitte bestätigen Sie die Sicherheitsprüfung und geben Sie den korrekten Code ein.</p>
+                </div>
+
                 <button type="submit">Nachricht senden</button>
             </form>
 
@@ -128,5 +152,6 @@
         <a href="../kontakte/index.html" class="impressumClass">Kontakt</a>
     </footer>
 </body>
+<script src="captcha.js"></script>
 <script src="../script.js"></script>
 </html>

@@ -60,8 +60,18 @@ document.addEventListener('DOMContentLoaded', function () {
     var contactForm = document.querySelector('[data-contact-form]');
 
     if (contactForm) {
+        var captchaInput = contactForm.querySelector('#captcha');
+
         contactForm.addEventListener('submit', function (event) {
             event.preventDefault();
+
+            if (
+                window.ContactCaptcha &&
+                captchaInput &&
+                !window.ContactCaptcha.validate(captchaInput.value)
+            ) {
+                return;
+            }
 
             var data = new FormData(contactForm);
             var name = data.get('name') || '';
